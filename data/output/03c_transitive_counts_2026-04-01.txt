@@ -1,0 +1,159 @@
+Transitive dependent counts — 2026-04-01
+Snapshot: 2026-03-23 21:01:01.160347+00:00
+Sample target per upstream (for 03d): 10,000
+
+=== axios ===
+  direct (depth 1): 155,068 packages
+  depth 2: 67,141 packages
+  depth 3: 25,991 packages
+  depth 4: 11,805 packages
+  depth 5: 9,522 packages
+  depth 6: 4,503 packages
+  depth 7: 1,166 packages
+  depth 8: 240 packages
+  depth 9: 60 packages
+  depth 10: 15 packages
+  depth 11: 7 packages
+  depth 12: 4 packages
+  depth 13: 3 packages
+  depth 14: 3 packages
+  depth 15: 3 packages
+  depth 16: 3 packages
+  depth 17: 3 packages
+  depth 18: 3 packages
+  depth 19: 3 packages
+  depth 20: 2 packages
+  depth 21: 2 packages
+  depth 22: 2 packages
+  depth 23: 2 packages
+  depth 24: 2 packages
+  depth 25: 2 packages
+  depth 26: 2 packages
+  depth 27: 2 packages
+  depth 28: 2 packages
+  depth 29: 2 packages
+  depth 30: 2 packages
+  depth 31: 2 packages
+  depth 32: 2 packages
+  depth 33: 1 packages
+  depth 34: 1 packages
+  depth 35: 1 packages
+  depth 36: 2 packages
+  depth 37: 1 packages
+  depth 38: 1 packages
+  depth 39: 1 packages
+  depth 40: 1 packages
+  depth 41: 1 packages
+  depth 42: 1 packages
+  depth 43: 1 packages
+  depth 44: 1 packages
+  depth 45: 1 packages
+  depth 46: 1 packages
+  depth 47: 1 packages
+  depth 48: 1 packages
+  depth 49: 1 packages
+  depth 50: 1 packages
+  depth 51: 1 packages
+  depth 52: 1 packages
+  depth 53: 1 packages
+  depth 54: 1 packages
+  depth 55: 1 packages
+  depth 56: 1 packages
+  depth 57: 1 packages
+  depth 58: 1 packages
+  depth 59: 1 packages
+  depth 60: 1 packages
+  depth 61: 1 packages
+  depth 62: 1 packages
+  depth 63: 1 packages
+  depth 64: 1 packages
+  depth 65: 1 packages
+  depth 66: 1 packages
+  depth 67: 1 packages
+  depth 68: 1 packages
+  depth 69: 1 packages
+  depth 70: 1 packages
+  ─
+  total transitive (depth > 1): 120,540
+  recommended modulus for ~10,000 sample: 12  (~10,045 packages)
+
+=== minimist ===
+  direct (depth 1): 40,572 packages
+  depth 2: 133,787 packages
+  depth 3: 200,734 packages
+  depth 4: 126,790 packages
+  depth 5: 60,752 packages
+  depth 6: 26,524 packages
+  depth 7: 9,191 packages
+  depth 8: 4,060 packages
+  depth 9: 475 packages
+  depth 10: 123 packages
+  depth 11: 57 packages
+  depth 12: 22 packages
+  depth 13: 14 packages
+  depth 14: 5 packages
+  depth 15: 4 packages
+  depth 16: 1 packages
+  depth 17: 2 packages
+  ─
+  total transitive (depth > 1): 562,541
+  recommended modulus for ~10,000 sample: 56  (~10,045 packages)
+
+=== moment ===
+  direct (depth 1): 56,703 packages
+  depth 2: 53,964 packages
+  depth 3: 23,754 packages
+  depth 4: 13,464 packages
+  depth 5: 4,004 packages
+  depth 6: 722 packages
+  depth 7: 136 packages
+  depth 8: 30 packages
+  depth 9: 9 packages
+  depth 10: 1 packages
+  depth 11: 2 packages
+  depth 12: 4 packages
+  depth 13: 1 packages
+  ─
+  total transitive (depth > 1): 96,091
+  recommended modulus for ~10,000 sample: 10  (~9,609 packages)
+
+=== semver ===
+  direct (depth 1): 75,675 packages
+  depth 2: 266,869 packages
+  depth 3: 241,948 packages
+  depth 4: 156,661 packages
+  depth 5: 89,922 packages
+  depth 6: 40,503 packages
+  depth 7: 15,602 packages
+  depth 8: 4,985 packages
+  depth 9: 1,066 packages
+  depth 10: 405 packages
+  depth 11: 160 packages
+  depth 12: 49 packages
+  depth 13: 9 packages
+  depth 14: 6 packages
+  depth 15: 3 packages
+  ─
+  total transitive (depth > 1): 818,188
+  recommended modulus for ~10,000 sample: 82  (~9,978 packages)
+
+=== underscore ===
+  direct (depth 1): 24,548 packages
+  depth 2: 26,298 packages
+  depth 3: 16,495 packages
+  depth 4: 30,049 packages
+  depth 5: 7,165 packages
+  depth 6: 3,572 packages
+  depth 7: 889 packages
+  depth 8: 335 packages
+  depth 9: 81 packages
+  depth 10: 28 packages
+  depth 11: 8 packages
+  depth 12: 3 packages
+  depth 13: 3 packages
+  depth 14: 3 packages
+  depth 15: 3 packages
+  depth 16: 3 packages
+  ─
+  total transitive (depth > 1): 84,935
+  recommended modulus for ~10,000 sample: 8  (~10,617 packages)

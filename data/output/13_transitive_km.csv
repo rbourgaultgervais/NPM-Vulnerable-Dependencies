@@ -1,0 +1,12 @@
+group,n,events,km_median,surv_365d,surv_730d
+overall,135383,23009,undefined,0.8594,0.841
+compat=0 (no safe X accessible),98214,11697,undefined,0.9111,0.893
+compat=1 (safe X accessible),37169,11312,undefined,0.7228,0.7037
+GHSA-4w2v-q235-vp99,4969,2344,undefined,0.5772,0.5476
+GHSA-8hfj-j24r-96c4,13782,2984,undefined,0.8135,0.7967
+GHSA-c2qf-rxjj-qqgw,69686,10626,undefined,0.8711,0.8545
+GHSA-cf4h-3jhx-xvhq,4971,759,undefined,0.8849,0.8656
+GHSA-cph5-m8f7-6c5x,1726,696,undefined,0.6738,0.6234
+GHSA-vh95-rmgr-6w4m,15354,2094,undefined,0.9068,0.8815
+GHSA-wc69-rhjr-hc9g,14561,2482,undefined,0.8576,0.8405
+GHSA-xvch-5gv4-984h,10334,1024,undefined,0.9283,0.9152

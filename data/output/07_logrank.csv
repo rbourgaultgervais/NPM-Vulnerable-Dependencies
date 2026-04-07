@@ -1,0 +1,5 @@
+variable,test,statistic,p_value,groups
+semver_compatible,log-rank,52.9855,0.0,2
+constraint_restrictiveness,multivariate log-rank,406.4664,0.0,5
+severity,multivariate log-rank,1858.189,0.0,3
+vuln_id,multivariate log-rank,2482.004,0.0,8

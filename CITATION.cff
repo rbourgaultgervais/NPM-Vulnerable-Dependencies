@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the thesis and repository."
+title: "Persistence of Exposure to Vulnerable Dependencies in npm"
+type: software
+authors:
+  - family-names: "Bourgault-Gervais"
+    given-names: "Raphael"
+    affiliation: "Bishop's University"
+abstract: "Analysis code and processed data for a survival study of remediation timing for vulnerable npm dependencies."
+keywords:
+  - "npm"
+  - "software supply chain security"
+  - "vulnerability remediation"
+  - "survival analysis"
+version: "1.0.0"
+date-released: "2026-04-05"

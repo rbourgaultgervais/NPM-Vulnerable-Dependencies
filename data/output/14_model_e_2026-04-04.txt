@@ -1,0 +1,44 @@
+Script 14 — Model E (reputational pressure)
+Run date: 2026-04-04
+Primary dataset: primary_clean.csv (174,438 rows)
+
+Downloads summary:
+  ok (confirmed value):  1,053
+  missing (0=low/unknown): 173,385
+  Median (ok rows):       4 downloads/week
+
+GitHub stars summary:
+  packages with GitHub link:    95,373
+  packages without GitHub link: 79,065
+  Median (found rows):          2 stars
+
+
+======================================================================
+  Model E  — log(pre_disclosure_downloads + 1)
+======================================================================
+  N = 174,438  |  events = 18,847 (10.8%)
+
+
+  Concordance: 0.852
+
+======================================================================
+  Model E-alt — log(github_stars + 1)
+======================================================================
+  N = 95,373  |  events = 11,715 (12.3%)
+
+
+  Concordance: 0.863
+
+======================================================================
+  COMPARISON SUMMARY
+======================================================================
+  Covariate                             Model E HR Model E-alt HR
+  ----------------------------------- ------------ --------------
+  semver_compatible                          0.863          0.786
+  constraint_restrictiveness                 1.161          1.074
+  days_since_last_pre_release                0.996          0.997
+  n_pre_disclosure_versions                  1.002          1.002
+  log_downloads                              1.107              —
+  log_stars                                      —          1.103
+
+  Concordance: Model E = 0.852 | Model E-alt = 0.863

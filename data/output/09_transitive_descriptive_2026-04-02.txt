@@ -1,0 +1,179 @@
+Loading C:\Bishops\Winter  2026\Coding LLMs\NPM Vulnerable Dependencies\scripts\..\data\raw\downstream_packages_transitive.csv ...
+Loaded: 7,864,643 rows, 12 columns
+
+======================================================================
+1. NULLS
+======================================================================
+No nulls in any column.
+
+======================================================================
+2. VERSION ROLE SPLIT
+======================================================================
+version_role
+post_disclosure          6803664
+pre_disclosure_latest    1060979
+
+Pre-disclosure rows:  1,060,979  (one per exposed package per vuln — this is the exposure population)
+Post-disclosure rows: 6,803,664  (versions published after disclosure — used for safe release detection)
+
+======================================================================
+3. PER-VULNERABILITY BREAKDOWN
+======================================================================
+            vuln_id upstream_package  unique_packages  pre_rows  post_rows  post_per_pre
+GHSA-4w2v-q235-vp99            axios            27894     27894     359732          12.9
+GHSA-8hfj-j24r-96c4           moment            58942     58942     460466           7.8
+GHSA-c2qf-rxjj-qqgw           semver           338205    338205    2174882           6.4
+GHSA-cf4h-3jhx-xvhq       underscore            37089     37089     145387           3.9
+GHSA-cph5-m8f7-6c5x            axios            34539     34539     419728          12.2
+GHSA-vh95-rmgr-6w4m         minimist           211288    211288    1230032           5.8
+GHSA-wc69-rhjr-hc9g           moment            61261     61261     450432           7.4
+GHSA-xvch-5gv4-984h         minimist           291761    291761    1563005           5.4
+
+======================================================================
+4. DEPTH DISTRIBUTION (pre_disclosure_latest rows only)
+======================================================================
+Overall:
+  depth 2:  349,240  (32.9%)
+  depth 3:  348,422  (32.8%)
+  depth 4:  216,342  (20.4%)
+  depth 5:   90,383  (8.5%)
+  depth 6:   40,288  (3.8%)
+  depth 7:   12,960  (1.2%)
+  depth 8:    2,684  (0.3%)
+  depth 9:      531  (0.1%)
+  depth 10:      129  (0.0%)
+
+By upstream package (unique packages per depth):
+minimum_depth         2       3      4      5      6     7     8    9   10
+upstream_package                                                          
+axios              17826    7850   2765   5324    838   363    35    8   2
+minimist           62075  114538  75919  24114  13196  4162   785  179  36
+moment             35299   14936   9560   1198    311    44     8    6   0
+semver            122579   96735  59599  37581  15014  5089  1319  223  66
+underscore         15606   10204   7707   2002    975   452   129    8   6
+
+======================================================================
+5. PACKAGE OVERLAP ACROSS VULNERABILITIES (pre_disclosure_latest)
+======================================================================
+# vulnerabilities a package appears in:
+  1 vuln(s):  166,817 packages  (35.1%)
+  2 vuln(s):  136,681 packages  (28.7%)
+  3 vuln(s):  118,619 packages  (24.9%)
+  4 vuln(s):   23,059 packages  (4.8%)
+  5 vuln(s):   17,475 packages  (3.7%)
+  6 vuln(s):    5,776 packages  (1.2%)
+  7 vuln(s):    5,564 packages  (1.2%)
+  8 vuln(s):    1,466 packages  (0.3%)
+
+======================================================================
+6. ROWS-PER-PACKAGE (post_disclosure) — activity proxy
+======================================================================
+Across all (package, vuln) pairs that have post-disclosure rows:
+count    114325.0
+mean         59.5
+std         255.0
+min           1.0
+25%           2.0
+50%           7.0
+75%          28.0
+max       10082.0
+
+Mean/median post-disclosure rows per package (by upstream):
+                   mean  median
+upstream_package               
+axios              96.5    12.0
+minimist           66.5     6.0
+moment            115.3    11.0
+semver             62.8     7.0
+underscore         49.8     7.0
+
+======================================================================
+7. TOP INTERMEDIATE PACKAGES (pre_disclosure_latest)
+======================================================================
+axios (34,539 unique packages — top 10 intermediates):
+  yeoman-generator                                6,987  (11.2%)
+  browser-sync                                    3,717  (6.0%)
+  @nestjs/common                                  2,499  (4.0%)
+  library.min.js                                  1,259  (2.0%)
+  gatsby                                          1,079  (1.7%)
+  @sap-cloud-sdk/core                               859  (1.4%)
+  webpack-cli                                       787  (1.3%)
+  yeoman-environment                                783  (1.3%)
+  @azure/identity                                   780  (1.2%)
+  log4js                                            729  (1.2%)
+
+minimist (291,761 unique packages — top 10 intermediates):
+  mkdirp                                         21,102  (4.2%)
+  yeoman-generator                               16,515  (3.3%)
+  babel-core                                     14,352  (2.9%)
+  handlebars                                     12,231  (2.4%)
+  eslint                                         10,777  (2.1%)
+  react-scripts                                  10,471  (2.1%)
+  express                                        10,347  (2.1%)
+  gulp-util                                       9,515  (1.9%)
+  gulp                                            8,818  (1.8%)
+  ember-cli-babel                                 8,508  (1.7%)
+
+moment (61,261 unique packages — top 10 intermediates):
+  antd                                           10,043  (8.4%)
+  yeoman-generator                                7,518  (6.3%)
+  sequelize                                       4,156  (3.5%)
+  datafire                                        4,108  (3.4%)
+  bunyan                                          4,060  (3.4%)
+  moment-timezone                                 2,782  (2.3%)
+  ant-design-vue                                  2,671  (2.2%)
+  joi                                             2,506  (2.1%)
+  jsonwebtoken                                    2,273  (1.9%)
+  chart.js                                        1,836  (1.5%)
+
+semver (338,205 unique packages — top 10 intermediates):
+  @babel/core                                    15,846  (4.7%)
+  jsonwebtoken                                   13,556  (4.0%)
+  @testing-library/react                          9,462  (2.8%)
+  yeoman-generator                                7,895  (2.3%)
+  @typescript-eslint/eslint-plugin                6,089  (1.8%)
+  gulp                                            5,155  (1.5%)
+  yargs                                           4,939  (1.5%)
+  ember-cli-babel                                 4,924  (1.5%)
+  node-sass                                       4,520  (1.3%)
+  webpack                                         4,422  (1.3%)
+
+underscore (37,089 unique packages — top 10 intermediates):
+  grunt                                           1,774  (4.8%)
+  react-scripts                                   1,575  (4.2%)
+  yeoman-generator                                1,373  (3.7%)
+  cheerio                                           828  (2.2%)
+  nodemailer                                        588  (1.6%)
+  nedb                                              583  (1.6%)
+  nomnom                                            516  (1.4%)
+  backbone                                          485  (1.3%)
+  fs-extra                                          482  (1.3%)
+  jsonpath                                          479  (1.3%)
+
+======================================================================
+8. ROUGH EXPOSURE ESTIMATE (pre_disclosure_latest)
+======================================================================
+Comparing resolved_upstream_version vs last_vuln_version and fixed_version.
+'Likely exposed' = resolved version is <= last_vuln_version (in the vulnerable range).
+'Already safe'   = resolved version is >= fixed_version.
+'Indeterminate'  = resolved version is between the two (gap cases) or parse failure.
+
+exposure_class                        already_safe  likely_exposed
+vuln_id             upstream_package                              
+GHSA-4w2v-q235-vp99 axios                    17076           10818
+GHSA-8hfj-j24r-96c4 moment                   54463            4479
+GHSA-c2qf-rxjj-qqgw semver                   82792          255413
+GHSA-cf4h-3jhx-xvhq underscore               16477           20612
+GHSA-cph5-m8f7-6c5x axios                    22110           12429
+GHSA-vh95-rmgr-6w4m minimist                181590           29698
+GHSA-wc69-rhjr-hc9g moment                   56603            4658
+GHSA-xvch-5gv4-984h minimist                260102           31659
+
+Overall:
+exposure_class
+already_safe      691213
+likely_exposed    369766
+
+Likely exposed: 369,766 / 1,060,979  (34.9%)
+Note: this is a BigQuery snapshot-based estimate using resolved versions, not the
+      declared constraint check that script 04 will perform. Use as rough guidance only.

@@ -1,0 +1,111 @@
+Loading downstream_packages_transitive.csv ...
+Depth-2 pre-disclosure rows: 349,240
+
+Unique X packages for depth-2 B packages: 15,696
+Of those in top-1661 list:        744
+
+Unique (X, vuln_id) pairs for depth-2: 25,590
+
+Building vulnerable version lists from npm registry cache ...
+  axios: 46 vulnerable versions (< 0.21.2)
+  moment: 71 vulnerable versions (< 2.29.2)
+  minimist: 28 vulnerable versions (< 1.2.6)
+  axios: 45 vulnerable versions (< 0.21.1)
+  moment: 73 vulnerable versions (< 2.29.4)
+  semver: 101 vulnerable versions (< 7.5.2)
+  underscore: 41 vulnerable versions (< 1.12.1)
+  minimist: 25 vulnerable versions (< 1.2.3)
+
+Loading exposure_cases.csv ...
+  event=1 entries: 19,938
+  event=0 entries: 191,122
+
+Source breakdown before packument fetches:
+  exposure_cases_event1 (safe date known):      4,753
+  exposure_cases_event0 (never remediated):    17,683
+  Needs packument fetch:                        3,154
+
+Unique X packages needing packument fetch: 2,730
+Fetching packuments (sequential to avoid Defender conflicts) ...
+
+Packages remaining after checkpoint: 2,730
+
+  [23:00:48] 50/2730 packuments processed (1.2/sec) — checkpoint saved (22,536 rows total)
+  [23:01:34] 100/2730 packuments processed (1.1/sec) — checkpoint saved (22,634 rows total)
+  [23:02:09] 150/2730 packuments processed (1.2/sec) — checkpoint saved (22,736 rows total)
+  [23:02:48] 200/2730 packuments processed (1.2/sec) — checkpoint saved (22,836 rows total)
+  [23:03:15] 250/2730 packuments processed (1.3/sec) — checkpoint saved (22,926 rows total)
+  [23:03:26] 300/2730 packuments processed (1.5/sec) — checkpoint saved (22,977 rows total)
+  [23:03:42] 350/2730 packuments processed (1.6/sec) — checkpoint saved (23,028 rows total)
+  [23:03:52] 400/2730 packuments processed (1.8/sec) — checkpoint saved (23,078 rows total)
+  [23:04:07] 450/2730 packuments processed (1.9/sec) — checkpoint saved (23,128 rows total)
+  [23:04:24] 500/2730 packuments processed (1.9/sec) — checkpoint saved (23,180 rows total)
+  [23:04:49] 550/2730 packuments processed (1.9/sec) — checkpoint saved (23,231 rows total)
+  [23:05:05] 600/2730 packuments processed (2.0/sec) — checkpoint saved (23,282 rows total)
+  [23:05:32] 650/2730 packuments processed (2.0/sec) — checkpoint saved (23,334 rows total)
+  [23:05:51] 700/2730 packuments processed (2.0/sec) — checkpoint saved (23,384 rows total)
+  [23:06:14] 750/2730 packuments processed (2.0/sec) — checkpoint saved (23,434 rows total)
+  [23:06:44] 800/2730 packuments processed (2.0/sec) — checkpoint saved (23,484 rows total)
+  [23:07:07] 850/2730 packuments processed (2.0/sec) — checkpoint saved (23,535 rows total)
+  [23:07:25] 900/2730 packuments processed (2.0/sec) — checkpoint saved (23,587 rows total)
+  [23:07:47] 950/2730 packuments processed (2.1/sec) — checkpoint saved (23,637 rows total)
+  [23:08:12] 1000/2730 packuments processed (2.1/sec) — checkpoint saved (23,687 rows total)
+  [23:08:39] 1050/2730 packuments processed (2.0/sec) — checkpoint saved (23,740 rows total)
+  [23:09:01] 1100/2730 packuments processed (2.1/sec) — checkpoint saved (23,790 rows total)
+  [23:09:21] 1150/2730 packuments processed (2.1/sec) — checkpoint saved (23,840 rows total)
+  [23:09:45] 1200/2730 packuments processed (2.1/sec) — checkpoint saved (23,890 rows total)
+  [23:10:08] 1250/2730 packuments processed (2.1/sec) — checkpoint saved (23,940 rows total)
+  [23:10:34] 1300/2730 packuments processed (2.1/sec) — checkpoint saved (23,991 rows total)
+  [23:10:48] 1350/2730 packuments processed (2.1/sec) — checkpoint saved (24,041 rows total)
+  [23:11:04] 1400/2730 packuments processed (2.1/sec) — checkpoint saved (24,093 rows total)
+  [23:11:21] 1450/2730 packuments processed (2.1/sec) — checkpoint saved (24,146 rows total)
+  [23:11:35] 1500/2730 packuments processed (2.2/sec) — checkpoint saved (24,197 rows total)
+  [23:11:53] 1550/2730 packuments processed (2.2/sec) — checkpoint saved (24,247 rows total)
+  [23:12:09] 1600/2730 packuments processed (2.2/sec) — checkpoint saved (24,297 rows total)
+  [23:12:32] 1650/2730 packuments processed (2.2/sec) — checkpoint saved (24,347 rows total)
+  [23:12:54] 1700/2730 packuments processed (2.2/sec) — checkpoint saved (24,398 rows total)
+  [23:13:08] 1750/2730 packuments processed (2.2/sec) — checkpoint saved (24,449 rows total)
+  [23:13:27] 1800/2730 packuments processed (2.2/sec) — checkpoint saved (24,500 rows total)
+  [23:13:50] 1850/2730 packuments processed (2.2/sec) — checkpoint saved (24,550 rows total)
+  [23:14:20] 1900/2730 packuments processed (2.2/sec) — checkpoint saved (24,640 rows total)
+  [23:14:53] 1950/2730 packuments processed (2.2/sec) — checkpoint saved (24,737 rows total)
+  [23:15:07] 2000/2730 packuments processed (2.2/sec) — checkpoint saved (24,800 rows total)
+  [23:15:24] 2050/2730 packuments processed (2.2/sec) — checkpoint saved (24,850 rows total)
+  [23:15:57] 2100/2730 packuments processed (2.2/sec) — checkpoint saved (24,900 rows total)
+  [23:16:21] 2150/2730 packuments processed (2.2/sec) — checkpoint saved (24,950 rows total)
+  [23:16:49] 2200/2730 packuments processed (2.2/sec) — checkpoint saved (25,001 rows total)
+  [23:17:24] 2250/2730 packuments processed (2.2/sec) — checkpoint saved (25,051 rows total)
+  [23:17:45] 2300/2730 packuments processed (2.2/sec) — checkpoint saved (25,103 rows total)
+  [23:18:08] 2350/2730 packuments processed (2.2/sec) — checkpoint saved (25,153 rows total)
+  [23:18:32] 2400/2730 packuments processed (2.2/sec) — checkpoint saved (25,203 rows total)
+  [23:19:15] 2450/2730 packuments processed (2.1/sec) — checkpoint saved (25,289 rows total)
+  [23:20:03] 2500/2730 packuments processed (2.1/sec) — checkpoint saved (25,357 rows total)
+  [23:20:59] 2550/2730 packuments processed (2.0/sec) — checkpoint saved (25,408 rows total)
+  [23:21:52] 2600/2730 packuments processed (2.0/sec) — checkpoint saved (25,460 rows total)
+  [23:22:31] 2650/2730 packuments processed (2.0/sec) — checkpoint saved (25,510 rows total)
+  [23:23:13] 2700/2730 packuments processed (1.9/sec) — checkpoint saved (25,560 rows total)
+
+Packument fetch summary:
+  Loaded successfully: 2,664
+  Oversized (>5 MB, skipped): 47
+  Timeouts:            0
+  Failed/not found:    19
+
+Checkpoint file removed (final output written).
+============================================================
+RESULTS SUMMARY
+============================================================
+source
+exposure_cases_event0           17683
+exposure_cases_event1            4753
+packument_not_exposed            3046
+packument_fetch_failed             82
+packument_exposed_remediated       15
+packument_exposed_never            11
+
+X packages with known safe date:   4,768
+X packages never exposed (pre-disclosure): 3,046
+X packages never remediated / failed:      17,776
+
+Output saved: c:\Bishops\Winter  2026\Coding LLMs\NPM Vulnerable Dependencies\scripts\..\data\processed\x_safe_dates.csv
+Total rows:   25,590

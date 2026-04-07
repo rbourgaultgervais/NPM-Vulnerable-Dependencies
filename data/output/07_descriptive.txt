@@ -1,0 +1,61 @@
+======================================================================
+DESCRIPTIVE STATISTICS — primary_clean
+======================================================================
+
+Overall
+  Total cases:         174,438
+  Events:               18,847  (10.8%)
+  Right-censored:      155,591  (89.2%)
+  Unique packages:      98,950
+  Vulnerabilities:           8
+
+Survival time (days) — all cases
+  Mean:    1420.7
+  Median:  1446.0
+  Min:     0
+  Max:     2177
+
+Survival time (days) — events only
+  Mean:    266.7
+  Median:  115.0
+  Min:     0
+  Max:     2169
+
+Per vulnerability
+  vuln_id                      pkg          sev           cases   events     pct  fix_lag
+  ---------------------------- ------------ ---------- -------- -------- ------- --------
+  GHSA-4w2v-q235-vp99          axios        MODERATE     28,085    5,087   18.1%       0d
+  GHSA-8hfj-j24r-96c4          moment       HIGH         31,028    2,989    9.6%       0d
+  GHSA-c2qf-rxjj-qqgw          semver       HIGH         18,801    2,333   12.4%      19d
+  GHSA-cf4h-3jhx-xvhq          underscore   CRITICAL     15,673    1,065    6.8%       0d
+  GHSA-cph5-m8f7-6c5x          axios        HIGH         27,049    2,460    9.1%       3d
+  GHSA-vh95-rmgr-6w4m          minimist     MODERATE     10,897    1,290   11.8%       0d
+  GHSA-wc69-rhjr-hc9g          moment       HIGH         32,109    3,096    9.6%       0d
+  GHSA-xvch-5gv4-984h          minimist     CRITICAL     10,796      527    4.9%     344d
+
+Safe release mechanism (events only)
+  constraint_updated          10,178  (54.0%)
+  dependency_removed           8,669  (46.0%)
+
+constraint_restrictiveness distribution
+  1 wildcard (*)       4,191  (2.4%)
+  2 range (>=)         1,200  (0.7%)
+  3 caret (^)        146,449  (84.0%)
+  4 tilde (~)          6,071  (3.5%)
+  5 exact             16,527  (9.5%)
+
+semver_compatible
+  0 not compatible       78,605  (45.1%)
+  1 compatible           95,833  (54.9%)
+
+days_since_last_pre_release
+  Mean:    911.3
+  Median:  734.0
+  p25:     264.0
+  p75:     1399.0
+
+n_pre_disclosure_versions
+  Mean:    27.9
+  Median:  8.0
+  p25:     4.0
+  p75:     23.0

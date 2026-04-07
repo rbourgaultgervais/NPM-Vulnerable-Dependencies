@@ -1,0 +1,5 @@
+covariate,hr_clean,hr_full,p_clean,p_full,stable
+semver_compatible,0.8638,0.8742,4e-06,1.4e-05,YES
+constraint_restrictiveness,1.1617,1.1681,0.0,0.0,YES
+days_since_last_pre_release,0.9962,0.9962,0.0,0.0,YES
+n_pre_disclosure_versions,1.0018,1.0021,0.0,0.0,YES

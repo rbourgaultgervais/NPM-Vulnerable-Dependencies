@@ -1,0 +1,6 @@
+pandas
+numpy
+lifelines
+matplotlib
+requests
+google-cloud-bigquery
