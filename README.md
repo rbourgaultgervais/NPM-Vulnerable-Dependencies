@@ -10,7 +10,6 @@ for reproduction, and the generated figures/results.
 ## Included materials
 
 - `Persistence of Exposure to Vulnerable Dependencies in npm.pdf`: final revised thesis PDF
-- `Persistence of Exposure to Vulnerable Dependencies in npm_pre revision.pdf`: archived pre-revision PDF
 - `scripts/`: numbered analysis pipeline scripts
 - `data/processed/`: processed datasets required to reproduce figures and model outputs
 - `data/output/`: generated figures, Cox model tables, descriptive outputs, and checks
