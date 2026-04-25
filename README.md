@@ -9,10 +9,30 @@ for reproduction, and the generated figures/results.
 
 ## Included materials
 
-- `Persistence of Exposure to Vulnerable Dependencies in npm.pdf`: final submitted thesis PDF
+- `Persistence of Exposure to Vulnerable Dependencies in npm.pdf`: final revised thesis PDF
+- `Persistence of Exposure to Vulnerable Dependencies in npm_pre revision.pdf`: archived pre-revision PDF
 - `scripts/`: numbered analysis pipeline scripts
 - `data/processed/`: processed datasets required to reproduce figures and model outputs
 - `data/output/`: generated figures, Cox model tables, descriptive outputs, and checks
+
+## Post-Defense transparency materials
+
+The final PDF includes a small post-defense revision addressing the paper's main measurement
+limitation: declared dependency constraints versus effective installed resolution. To keep the
+GitHub version fully transparent, this repository also includes the validation materials used
+for that revision:
+
+- `scripts/17_lockfile_sample.py`: draws a stratified sample of disputed direct cases and
+  checks committed GitHub lockfiles against the fixed upstream version
+- `scripts/17_regenerate_summary.py`: rebuilds the lockfile validation summary from the
+  consolidated CSV output
+- `data/output/17_lockfile_sample_2026-04-08_final.csv`: consolidated package-level results
+- `data/output/17_lockfile_sample_2026-04-08_summary.txt`: headline validation results
+- `data/output/17_lockfile_sample_2026-04-08_batch_*.csv`: per-batch outputs retained for
+  auditability
+
+These materials are supplementary. They are not required to reproduce the core direct or
+transitive survival analyses, but they document the additional evidence used in the final PDF.
 
 ## Research question
 
@@ -115,6 +135,7 @@ Run the scripts in numerical order for complete reproduction from raw sources:
 | `13` | Cox model on the transitive dataset | outputs in `data/output/` |
 | `13b` | Activity gradient check and Figure 3 | outputs in `data/output/` |
 | `14` | Exploratory downloads-based extension | outputs in `data/output/` |
+| `17` | Post-defense GitHub lockfile validation sample | `17_lockfile_sample_<date>_final.csv`, `17_lockfile_sample_<date>_summary.txt` |
 
 ## Data sources
 

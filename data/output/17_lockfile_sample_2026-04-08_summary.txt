@@ -1,0 +1,32 @@
+Script 17 — Lockfile Sample Summary
+Run date: 2026-04-08
+============================================================
+
+Sample size:          553
+Repo found on GitHub: 469 (84.8%)
+Lockfile found:       184 (33.3%)
+Upstream pkg in lock: 167 (30.2%)
+
+Of 166 assessable packages (locked version parseable):
+  Actually safe (locked >= fixed):         42 (25.3%)
+  Actually vulnerable (locked < fixed):    124 (74.7%)
+  Version string unparseable:              1
+
+Interpretation:
+  Of disputed packages (semver_compat=1, no observed safe release),
+  25.3% were actually running the fixed version via lockfile
+  74.7% were still pinned to a vulnerable version.
+
+--- By vulnerability ---
+  GHSA-4w2v-q235-vp99 (axios): 68 sampled, 26 assessable → 30.8% safe
+  GHSA-8hfj-j24r-96c4 (moment): 57 sampled, 13 assessable → 7.7% safe
+  GHSA-c2qf-rxjj-qqgw (semver): 65 sampled, 21 assessable → 23.8% safe
+  GHSA-cf4h-3jhx-xvhq (underscore): 79 sampled, 18 assessable → 27.8% safe
+  GHSA-cph5-m8f7-6c5x (axios): 57 sampled, 14 assessable → 14.3% safe
+  GHSA-vh95-rmgr-6w4m (minimist): 82 sampled, 24 assessable → 37.5% safe
+  GHSA-wc69-rhjr-hc9g (moment): 61 sampled, 21 assessable → 9.5% safe
+  GHSA-xvch-5gv4-984h (minimist): 84 sampled, 29 assessable → 34.5% safe
+
+--- By activity group ---
+  active: 312 sampled, 115 assessable → 29.6% safe
+  dormant: 241 sampled, 51 assessable → 15.7% safe

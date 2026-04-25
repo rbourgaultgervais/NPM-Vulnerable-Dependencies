@@ -1,0 +1,10 @@
+downstream_package,vuln_id,upstream_package,fixed_version,declared_constraint,days_since_last_pre_release,activity_group,github_url,repo_found,lockfile_found,lockfile_version,locked_version,locked_is_safe,locked_is_vulnerable,notes
+sample_react_library_bargeron,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.18.1,397.0,dormant,NGimhana/sample_react_component_library_boilerplate,yes,yes,1,0.19.0,no,yes,locked=0.19.0 < fixed=0.21.1 → still exposed
+axios-offline,GHSA-4w2v-q235-vp99,axios,0.21.1,*,991.0,dormant,jonkofee/axios-offline,yes,no,,,,,no package-lock.json at repo root
+graphfront-ui,GHSA-4w2v-q235-vp99,axios,0.21.1,latest,863.0,dormant,jscomplete/graphfront-ui,yes,no,,,,,no package-lock.json at repo root
+compound-finance-cli,GHSA-4w2v-q235-vp99,axios,0.21.1,latest,739.0,dormant,yuma300/compound-finance-cli,no,no,,,,,repo not found or private
+api_ocr_space,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.18.1,426.0,dormant,Cyb3rN4u7/api_ocr_space,yes,yes,1,0.21.1,yes,no,locked=0.21.1 >= fixed=0.21.1 → functionally safe
+oracleepmcloud,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.19.0,529.0,dormant,ChrisJolie/oracleepmcloud,yes,yes,1,0.19.0,no,yes,locked=0.19.0 < fixed=0.21.1 → still exposed
+simple-react-dropzone,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.15,801.0,dormant,lucas-issa/simple-react-dropzone,yes,no,,,,,no package-lock.json at repo root
+curlirize-for-axios,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.19.0,446.0,dormant,delirius325/axios-curlirize,yes,no,,,,,no package-lock.json at repo root
+ethp,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.18.1,535.0,dormant,odv/ethp,no,no,,,,,repo not found or private

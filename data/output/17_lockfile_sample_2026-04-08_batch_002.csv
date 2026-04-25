@@ -1,0 +1,51 @@
+downstream_package,vuln_id,upstream_package,fixed_version,declared_constraint,days_since_last_pre_release,activity_group,github_url,repo_found,lockfile_found,lockfile_version,locked_version,locked_is_safe,locked_is_vulnerable,notes
+@o2xp/react-chart,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.29.1,411.0,dormant,o2xp/react-chart,yes,no,,,,,no package-lock.json at repo root
+hubot-rm-files,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.17.1,1901.0,dormant,tsmsogn/hubot-rm-files,yes,no,,,,,no package-lock.json at repo root
+cacheable-middleware,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.22.2,1338.0,dormant,steveukx/cacheable-middleware,yes,yes,1,2.22.2,no,yes,locked=2.22.2 < fixed=2.29.2 → still exposed
+@tstrv/angular-2-daterangepicker,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.17.1,1108.0,dormant,technikhil314/angular-2-daterangepicker,yes,yes,1,2.29.1,no,yes,locked=2.29.1 < fixed=2.29.2 → still exposed
+aiokit,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.24.0,909.0,dormant,DmitryDorofeev/aiokit,no,no,,,,,repo not found or private
+rwl-date-picker,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.24.0,762.0,dormant,vlio20/angular-datepicker,yes,yes,3,,,,moment not found in lockfile
+rmsjs,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.10.2,2528.0,dormant,invelo/rms,yes,no,,,,,no package-lock.json at repo root
+rethinkdb-websocket-server-test,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.22.1,1409.0,dormant,rezaurc/rethinkdb-websocket-server,yes,no,,,,,no package-lock.json at repo root
+jser-item-category-parser,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.22.0,1464.0,dormant,jser/jser-item-category-parser,yes,no,,,,,no package-lock.json at repo root
+cra-template-ant-dashboard,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.29.1,478.0,dormant,MirrorBottle/ant-dashboard,yes,no,,,,,no package-lock.json at repo root
+bugfinder-commitpath-quantifier-sonarqube,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.1,221.0,active,penguinsAreFunny/bugFinder-commitPath-quantifier-sonarqube,yes,yes,2,2.29.1,no,yes,locked=2.29.1 < fixed=2.29.4 → still exposed
+@celastrina/core,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.1,10.0,active,celastrina/core,yes,no,,,,,no package-lock.json at repo root
+orch-daterangepicker,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.1,26.0,active,GabrielCescon/orch-daterangepicker,yes,yes,1,2.29.1,no,yes,locked=2.29.1 < fixed=2.29.4 → still exposed
+build-revision,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.28.0,361.0,active,abhishekdev/build-revision,yes,yes,1,,,,moment not found in lockfile
+@lykmapipo/weather,GHSA-wc69-rhjr-hc9g,moment,2.29.4,>=2.29.1,303.0,active,lykmapipo/weather,yes,no,,,,,no package-lock.json at repo root
+@it_mike_s/node-firebirdy,GHSA-wc69-rhjr-hc9g,moment,2.29.4,~2.29.1,337.0,active,IT-MikeS/node-firebirdy,no,no,,,,,repo not found or private
+@notyetspecified/express-server-status,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.11.1,98.0,active,notyetspecified/express-server-status,yes,no,,,,,no package-lock.json at repo root
+dl-toolkits,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.1,147.0,active,mrdulin/DL-Toolkits,yes,yes,1,2.29.1,no,yes,locked=2.29.1 < fixed=2.29.4 → still exposed
+synalgic-components,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.1,121.0,active,schwiftycode/synalgic-components,no,no,,,,,repo not found or private
+expo-components,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.24.0,337.0,active,cloudhubke/expo-components,yes,no,,,,,no package-lock.json at repo root
+@alitajs/input-tag,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.1,92.0,active,alitajs/select,yes,no,,,,,no package-lock.json at repo root
+@crescendocat/log-helper,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.3,65.0,active,crescendoCat/log-helper,yes,no,,,,,no package-lock.json at repo root
+@ucipass/jpg,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.18.1,91.0,active,ucipass/ucipass-jpg,yes,yes,1,2.29.2,no,yes,locked=2.29.2 < fixed=2.29.4 → still exposed
+@dgiot/dgiot-mqtt-dashboard,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.1,39.0,active,dgiot/dgiot-mqtt-dashboard,yes,no,,,,,no package-lock.json at repo root
+fish-ui,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.18.1,40.0,active,myliang/fish-ui,yes,yes,2,2.27.0,no,yes,locked=2.27.0 < fixed=2.29.4 → still exposed
+react-booking-form,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.1,70.0,active,max-sym/react-booking-form,yes,no,,,,,no package-lock.json at repo root
+pwomp,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.18.1,1736.0,dormant,frxnz/pwomp,yes,yes,1,2.18.1,no,yes,locked=2.18.1 < fixed=2.29.4 → still exposed
+freetier,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.24.0,1239.0,dormant,ccwukong/freetier,no,no,,,,,repo not found or private
+maxleap-hotload-cli,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.10.6,2297.0,dormant,MaxLeap/HotLoad,yes,no,,,,,no package-lock.json at repo root
+hain-plugin-npms,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.15.1,2100.0,dormant,ingro/hain-plugin-npms,yes,no,,,,,no package-lock.json at repo root
+hexin,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.18.1,1839.0,dormant,ccau1/hexin,yes,yes,1,2.18.1,no,yes,locked=2.18.1 < fixed=2.29.4 → still exposed
+upload-to-qiniu-webpack-plugin,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.22.2,499.0,dormant,MaelWeb/upload-to-qiniu-webpack-plugin,yes,yes,1,2.22.2,no,yes,locked=2.22.2 < fixed=2.29.4 → still exposed
+ic-datepicker,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.17.1,675.0,dormant,icklechris/ic-datepicker,yes,no,,,,,no package-lock.json at repo root
+excess,GHSA-wc69-rhjr-hc9g,moment,2.29.4,>=2.0.0,2824.0,dormant,ConnectedSets/ConnectedSets,yes,yes,1,,,,moment not found in lockfile
+hubot-timezone,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.10.3,2225.0,dormant,ryandao/hubot-timezone,yes,no,,,,,no package-lock.json at repo root
+cg-runner,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.10.6,2384.0,dormant,feugy/cg-runner,yes,no,,,,,no package-lock.json at repo root
+widget-cms,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.12.0,478.0,dormant,NodeZA/widget-cms,yes,yes,1,2.21.0,no,yes,locked=2.21.0 < fixed=2.29.4 → still exposed
+goan-react,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.11.2,2315.0,dormant,kevineaton/goan-react,yes,no,,,,,no package-lock.json at repo root
+n_shell,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,57.0,active,nfischer/n_shell,yes,yes,2,1.2.6,yes,no,locked=1.2.6 >= fixed=1.2.6 → functionally safe
+sane,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.1.1,263.0,active,amasad/sane,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.6 → still exposed
+melit-build-war,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,340.0,active,devmelit/build-war,yes,yes,2,1.2.3,no,yes,locked=1.2.3 < fixed=1.2.6 → still exposed
+@ukhomeoffice/taskflow,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,112.0,active,UKHomeOffice/taskflow,yes,yes,3,1.2.6,yes,no,locked=1.2.6 >= fixed=1.2.6 → functionally safe
+kradan,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,334.0,active,Sellsuki/kradan,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.6 → still exposed
+teleterminal,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,238.0,active,amwmedia/teleterminal,yes,yes,1,1.2.5,no,yes,locked=1.2.5 < fixed=1.2.6 → still exposed
+unified-args,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.0.0,221.0,active,unifiedjs/unified-args,yes,no,,,,,no package-lock.json at repo root
+mediaklikk-downloader,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,142.0,active,a-sync/mediaklikk-downloader,yes,yes,2,1.2.3,no,yes,locked=1.2.3 < fixed=1.2.6 → still exposed
+@lewisl9029/pulumi-native-es-modules,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,215.0,active,pulumi/pulumi,yes,no,,,,,no package-lock.json at repo root
+node-jql,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,49.0,active,kennysng/node-jql,yes,no,,,,,no package-lock.json at repo root
+platypi-cli,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,338.0,active,Platypi/platypi-cli,yes,yes,2,1.2.8,yes,no,locked=1.2.8 >= fixed=1.2.6 → functionally safe
+@tradle/qr-schema,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,70.0,active,tradle/qr-schema,yes,no,,,,,no package-lock.json at repo root

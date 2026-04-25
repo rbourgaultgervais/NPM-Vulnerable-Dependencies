@@ -1,0 +1,51 @@
+downstream_package,vuln_id,upstream_package,fixed_version,declared_constraint,days_since_last_pre_release,activity_group,github_url,repo_found,lockfile_found,lockfile_version,locked_version,locked_is_safe,locked_is_vulnerable,notes
+rxjs-grpc,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,295.0,active,kondi/rxjs-grpc,yes,no,,,,,no package-lock.json at repo root
+award,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,25.0,active,XimalayaCloud/award,yes,no,,,,,no package-lock.json at repo root
+nugget,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.1.0,29.0,active,maxogden/nugget,yes,yes,1,1.2.6,yes,no,locked=1.2.6 >= fixed=1.2.6 → functionally safe
+@stdlib/stdlib,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,209.0,active,stdlib-js/stdlib,yes,no,,,,,no package-lock.json at repo root
+autocannon-reporter,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,312.0,active,thekemkid/autocannon-reporter,yes,no,,,,,no package-lock.json at repo root
+generate-vbb-graph,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,336.0,active,derhuerst/generate-vbb-graph,yes,no,,,,,no package-lock.json at repo root
+@jupyterlab/coreutils,GHSA-xvch-5gv4-984h,minimist,1.2.6,~1.2.0,4.0,active,jupyterlab/jupyterlab,yes,no,,,,,no package-lock.json at repo root
+sm.bump,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,1884.0,dormant,sourcemint/sm.bump,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.6 → still exposed
+gic,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,2277.0,dormant,bonegollira/gic,yes,no,,,,,no package-lock.json at repo root
+coinhive-firefox-offcial,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,1158.0,dormant,cazala/coin-hive,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.6 → still exposed
+files2text,GHSA-xvch-5gv4-984h,minimist,1.2.6,1,619.0,dormant,plantain-00/files2text,yes,no,,,,,no package-lock.json at repo root
+@mapbox/geojson-merge,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,861.0,dormant,mapbox/geojson-merge,yes,no,,,,,no package-lock.json at repo root
+@wesleytodd/buildjs,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,944.0,dormant,wesleytodd/buildjs,yes,no,,,,,no package-lock.json at repo root
+api-mocking-proxy,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,1749.0,dormant,colinbate/api-mocking-proxy,yes,no,,,,,no package-lock.json at repo root
+cut-release,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.1.1,2385.0,dormant,bjoerge/cut-release,yes,no,,,,,no package-lock.json at repo root
+amount-format,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,1741.0,dormant,srcagency/amount-format,yes,no,,,,,no package-lock.json at repo root
+@thetrg/editor-widget,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,1031.0,dormant,thetrg/editor-widget,no,no,,,,,repo not found or private
+wintersmith,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,1215.0,dormant,jnordberg/wintersmith,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.6 → still exposed
+@maxwellmri/serve,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,1473.0,dormant,maxwellmri/serve,no,no,,,,,repo not found or private
+docklift,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,2185.0,dormant,kt3k/docklift,yes,no,,,,,no package-lock.json at repo root
+react-native-page-creator,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,1503.0,dormant,ucev/react-native-page-creator,no,no,,,,,repo not found or private
+pc-sub,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.1.1,2304.0,dormant,jincdream/pc-sub,yes,no,,,,,no package-lock.json at repo root
+phantomhar,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.1.0,1786.0,dormant,cvan/phantomHAR,yes,no,,,,,no package-lock.json at repo root
+@nvdlug/ab-commander,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,358.0,active,nvdlug/ab-commander,no,no,,,,,repo not found or private
+@resdir/npm-link,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,221.0,active,resdir/resdir,yes,no,,,,,no package-lock.json at repo root
+tronair-cli,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,300.0,active,colradi/tronair-cli,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.3 → still exposed
+@johnls/markdown-book,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,227.0,active,jlyonsmith/markdown-book,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.3 → still exposed
+cy-react-cli,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,77.0,active,jibenziliao/cy-react-cli,yes,no,,,,,no package-lock.json at repo root
+ffrc-cli,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,183.0,active,ishiijp/ffrc-cli,yes,no,,,,,no package-lock.json at repo root
+app-framework,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,308.0,active,scriptPilot/app-framework,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.3 → still exposed
+sdgoo-tools,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,327.0,active,sdgoo/sdgoo-tools,no,no,,,,,repo not found or private
+moda-web-library,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,1.0,active,ModaOperandi/website,no,no,,,,,repo not found or private
+sabre-mythx,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,46.0,active,b-mueller/sabre,yes,no,,,,,no package-lock.json at repo root
+commandico,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.1.1,262.0,active,martinheidegger/commandico,yes,no,,,,,no package-lock.json at repo root
+xmocker-cli,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,269.0,active,wenlonghuo/fe-mock-server,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.3 → still exposed
+melit-build-war,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,16.0,active,devmelit/build-war,yes,yes,2,1.2.3,yes,no,locked=1.2.3 >= fixed=1.2.3 → functionally safe
+meshcommander,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,7.0,active,Ylianst/MeshCommander,yes,no,,,,,no package-lock.json at repo root
+vjscli,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,9.0,active,luispmoraisc/cli,no,no,,,,,repo not found or private
+@masim/github-release-notes,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,289.0,active,masim05/github-release-notes,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.3 → still exposed
+antd-tools,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,260.0,active,ant-design/antd-tools,yes,no,,,,,no package-lock.json at repo root
+raydiant-scripts,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,1.0,active,mirainc/raydiant-kit,no,no,,,,,repo not found or private
+potranslator,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,36.0,active,Samurai016/PoTranslator,yes,no,,,,,no package-lock.json at repo root
+yaml-files,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,597.0,dormant,scisco/yaml-files,yes,no,,,,,no package-lock.json at repo root
+share-files,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,740.0,dormant,antoaravinth/share-files,yes,no,,,,,no package-lock.json at repo root
+ezcmd,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,1122.0,dormant,eric7578/ezcmd,yes,no,,,,,no package-lock.json at repo root
+scaffs-cli,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,1056.0,dormant,itslenny/scaffs-cli,yes,no,,,,,no package-lock.json at repo root
+zdocs,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,*,2235.0,dormant,danzimm/zdocs,yes,no,,,,,no package-lock.json at repo root
+dool-dom,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,784.0,dormant,lcc19941214/dool-dom,yes,no,,,,,no package-lock.json at repo root
+chicago-capitalize,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.1.1,1757.0,dormant,timdp/chicago-capitalize,yes,no,,,,,no package-lock.json at repo root
+detect-generator-support,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,1505.0,dormant,planeshifter/detect-generator-support,yes,no,,,,,no package-lock.json at repo root

@@ -1,0 +1,45 @@
+downstream_package,vuln_id,upstream_package,fixed_version,declared_constraint,days_since_last_pre_release,activity_group,github_url,repo_found,lockfile_found,lockfile_version,locked_version,locked_is_safe,locked_is_vulnerable,notes
+@hokify/axios,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,288.0,active,nuxt-community/axios-module,yes,no,,,,,no package-lock.json at repo root
+kyma-js,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,184.0,active,kyma-project/kyma,yes,yes,3,,,,axios not found in lockfile
+homebridge-terneo-heatfloor,GHSA-cph5-m8f7-6c5x,axios,0.21.2,>=0.19.2,431.0,dormant,wiistriker/homebridge-terneo-heatfloor,yes,no,,,,,no package-lock.json at repo root
+api-portainer,GHSA-cph5-m8f7-6c5x,axios,0.21.2,>=0.18.1,696.0,dormant,openderock/api-portainer,no,no,,,,,repo not found or private
+apigee-mint,GHSA-cph5-m8f7-6c5x,axios,0.21.2,>=0.19.0,604.0,dormant,mikesson/apigee-mint-node,yes,yes,1,0.21.2,yes,no,locked=0.21.2 >= fixed=0.21.2 → functionally safe
+@aird/sdk,GHSA-cph5-m8f7-6c5x,axios,0.21.2,*,517.0,dormant,AirDwing/js-airx-sdk,yes,no,,,,,no package-lock.json at repo root
+@textpress/gulp-deploy-from-s3,GHSA-cph5-m8f7-6c5x,axios,0.21.2,*,602.0,dormant,textpress/gulp-deploy-from-s3,yes,no,,,,,no package-lock.json at repo root
+pageloader-sethlans,GHSA-cph5-m8f7-6c5x,axios,0.21.2,*,1173.0,dormant,sethlan/project-lvl3-s262,yes,yes,1,0.18.0,no,yes,locked=0.18.0 < fixed=0.21.2 → still exposed
+zabbix-client,GHSA-cph5-m8f7-6c5x,axios,0.21.2,*,735.0,dormant,aluisiora/zabbix-typescript-client,yes,no,,,,,no package-lock.json at repo root
+rap-axios-plugin,GHSA-cph5-m8f7-6c5x,axios,0.21.2,*,1540.0,dormant,tlzzu/rap-axios-plugin,yes,no,,,,,no package-lock.json at repo root
+@nitive/axios-client-mock,GHSA-cph5-m8f7-6c5x,axios,0.21.2,>=0.18.0,719.0,dormant,Nitive/axios-client-mock,yes,no,,,,,no package-lock.json at repo root
+page-loader,GHSA-cph5-m8f7-6c5x,axios,0.21.2,>=0.16.1,1595.0,dormant,amlagoda/project-lvl3-s71,no,no,,,,,repo not found or private
+rdb-page-loader,GHSA-cph5-m8f7-6c5x,axios,0.21.2,*,1585.0,dormant,ReDBrother/page-loader,yes,no,,,,,no package-lock.json at repo root
+@panhezeng/vue-axios,GHSA-cph5-m8f7-6c5x,axios,0.21.2,latest,728.0,dormant,panhezeng/vue-axios,yes,no,,,,,no package-lock.json at repo root
+node-ifunny,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,46.0,active,theabbie/ifunny,yes,yes,1,0.21.0,no,yes,locked=0.21.0 < fixed=0.21.1 → still exposed
+ecomplus-app-sdk,GHSA-4w2v-q235-vp99,axios,0.21.1,0.x,324.0,active,ecomclub/ecomplus-app-sdk,yes,yes,2,1.13.6,yes,no,locked=1.13.6 >= fixed=0.21.1 → functionally safe
+@tides/locations,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,4.0,active,gretzky/tides,no,no,,,,,repo not found or private
+celestial-bodies,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,27.0,active,hieronymous-bean/celestial-bodies,yes,yes,1,0.21.4,yes,no,locked=0.21.4 >= fixed=0.21.1 → functionally safe
+rebrandly-cleanup,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,28.0,active,JakeMaldonado/rebrandly-cleanup,yes,yes,1,0.21.0,no,yes,locked=0.21.0 < fixed=0.21.1 → still exposed
+@rescribe/cli,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,15.0,active,rescribe-dev/rescribe,yes,no,,,,,no package-lock.json at repo root
+hongguang-style,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,22.0,active,hongguang-alt/hongguang-style,yes,yes,1,0.21.0,no,yes,locked=0.21.0 < fixed=0.21.1 → still exposed
+blockchain-payments-node,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,69.0,active,JorgenVatle/blockchain-payments-node,yes,no,,,,,no package-lock.json at repo root
+esix-api,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,8.0,active,jylescoad-ward/esix-api,no,no,,,,,repo not found or private
+@daineah/gatsby-source-gravityforms,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.19.2,91.0,active,dmachio/gatsby-source-gravityforms,yes,no,,,,,no package-lock.json at repo root
+memes.com,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,33.0,active,theabbie/memes.com,yes,yes,1,0.21.0,no,yes,locked=0.21.0 < fixed=0.21.1 → still exposed
+cra-template-ant-dashboard,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,23.0,active,MirrorBottle/ant-dashboard,yes,no,,,,,no package-lock.json at repo root
+fmgpacker,GHSA-4w2v-q235-vp99,axios,0.21.1,0.x,275.0,active,Azgaar/Fantasy-Map-Generator,yes,yes,3,,,,axios not found in lockfile
+termd,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,25.0,active,dephraiim/termd,yes,yes,1,0.21.1,yes,no,locked=0.21.1 >= fixed=0.21.1 → functionally safe
+experience-engine,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,60.0,active,Source-Digital/experience-engine-sdk,no,no,,,,,repo not found or private
+mapix,GHSA-4w2v-q235-vp99,axios,0.21.1,*,585.0,dormant,ikatun/mapix,yes,yes,1,0.18.0,no,yes,locked=0.18.0 < fixed=0.21.1 → still exposed
+webpack-devil,GHSA-4w2v-q235-vp99,axios,0.21.1,0,799.0,dormant,realgeoffrey/lerna-demo,no,no,,,,,repo not found or private
+@banbrick/react-utils,GHSA-4w2v-q235-vp99,axios,0.21.1,*,675.0,dormant,JiarongGu/banbrick-redux-utils,no,no,,,,,repo not found or private
+strava-live-segments,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.19.0,581.0,dormant,Ogadai/strava-live-segments,yes,yes,1,0.19.0,no,yes,locked=0.19.0 < fixed=0.21.1 → still exposed
+@neekojs/server,GHSA-4w2v-q235-vp99,axios,0.21.1,latest,380.0,dormant,neekojs/server,yes,no,,,,,no package-lock.json at repo root
+aisweb-brasil,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.19.0,576.0,dormant,jpedroh/aisweb-brasil,no,no,,,,,repo not found or private
+getslacked,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.18.1,562.0,dormant,chandu1310/getslacked,yes,no,,,,,no package-lock.json at repo root
+react-native-surveys,GHSA-4w2v-q235-vp99,axios,0.21.1,*,454.0,dormant,venits/native-forms,yes,no,,,,,no package-lock.json at repo root
+page-loader,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.16.1,1355.0,dormant,amlagoda/project-lvl3-s71,no,no,,,,,repo not found or private
+project-test-thiago,GHSA-4w2v-q235-vp99,axios,0.21.1,*,613.0,dormant,thiagoeti/project-test,no,no,,,,,repo not found or private
+@panhezeng/vue-axios,GHSA-4w2v-q235-vp99,axios,0.21.1,latest,488.0,dormant,panhezeng/vue-axios,yes,no,,,,,no package-lock.json at repo root
+ts2swagger,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.18.1,551.0,dormant,terotests/ts2swagger,yes,yes,1,0.19.0,no,yes,locked=0.19.0 < fixed=0.21.1 → still exposed
+async-page-loader,GHSA-4w2v-q235-vp99,axios,0.21.1,*,1181.0,dormant,Rende11/page-loader,yes,no,,,,,no package-lock.json at repo root
+axiom-api,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.19.0,382.0,dormant,axiom-org/axiom,yes,no,,,,,no package-lock.json at repo root
+ts-iamport,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.18.1,475.0,dormant,tak-bro/ts-iamport,yes,no,,,,,no package-lock.json at repo root

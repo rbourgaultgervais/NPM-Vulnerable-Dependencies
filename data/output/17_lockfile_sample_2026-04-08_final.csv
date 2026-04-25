@@ -1,0 +1,554 @@
+downstream_package,vuln_id,upstream_package,fixed_version,declared_constraint,days_since_last_pre_release,activity_group,github_url,repo_found,lockfile_found,lockfile_version,locked_version,locked_is_safe,locked_is_vulnerable,notes
+tbirds,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.9.1,189.0,active,umeboshi2/tbirds,yes,yes,1,1.11.0,no,yes,locked=1.11.0 < fixed=1.12.1 → still exposed
+unexpected-mitm,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,165.0,active,unexpectedjs/unexpected-mitm,yes,no,,,,,no package-lock.json at repo root
+grunt-sql-bakery,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.10.2,337.0,active,NewsappAJC/sql-bakery,yes,yes,1,1.10.2,no,yes,locked=1.10.2 < fixed=1.12.1 → still exposed
+node-eve,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.9.1,158.0,active,SonoIo/node-eve,yes,yes,2,1.13.6,yes,no,locked=1.13.6 >= fixed=1.12.1 → functionally safe
+@iooxa/runtime,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.10.2,153.0,active,iooxa/runtime,yes,no,,,,,no package-lock.json at repo root
+restfulize_promise,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,148.0,active,jasonfutch/restfulize_promise,yes,no,,,,,no package-lock.json at repo root
+sgd_visualization_new,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,323.0,active,yeastgenome/sgd_visualization,yes,yes,1,1.9.1,no,yes,locked=1.9.1 < fixed=1.12.1 → still exposed
+teditor,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,291.0,active,TobiasNickel/teditor,yes,yes,1,,,,underscore not found in lockfile
+active-knex,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.9.1,352.0,active,SamDuvall/active-knex,yes,no,,,,,no package-lock.json at repo root
+juristek-parser,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,198.0,active,bipbop/juristek-parser,yes,yes,1,,,,underscore not found in lockfile
+embark,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,271.0,active,embarklabs/embark,yes,no,,,,,no package-lock.json at repo root
+mydockerjs,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,126.0,active,giper45/docker-js,yes,yes,3,1.13.7,yes,no,locked=1.13.7 >= fixed=1.12.1 → functionally safe
+opentok-text-chat,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.11.0,239.0,active,opentok/accelerator-textchat-js,yes,no,,,,,no package-lock.json at repo root
+@zooshgroup/dbdiff,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,353.0,active,zooshgroup/dbdiff,yes,yes,1,1.9.2,no,yes,locked=1.9.2 < fixed=1.12.1 → still exposed
+stacked-area,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.9.1,283.0,active,ulfschneider/stacked-area,yes,yes,1,1.9.1,no,yes,locked=1.9.1 < fixed=1.12.1 → still exposed
+node-bing-api,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.6.0,33.0,active,goferito/node-bing-api,yes,no,,,,,no package-lock.json at repo root
+@adncorp/apify,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.10.2,212.0,active,apifytech/apify-js,yes,no,,,,,no package-lock.json at repo root
+wechaty-log-monitor,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.10.2,265.0,active,archywillhe/wechaty-log-monitor,yes,yes,1,1.10.2,no,yes,locked=1.10.2 < fixed=1.12.1 → still exposed
+local-json-cache,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.9.2,7.0,active,guptamohit385/filedb,no,no,,,,,repo not found or private
+json-on-relations,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.9.1,9.0,active,VinceZK/json-on-relations,yes,no,,,,,no package-lock.json at repo root
+objectum-ee,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.9.1,15.0,active,objectum/objectum-ee,no,no,,,,,repo not found or private
+react-signals-plot,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.9.1,313.0,active,gromtech/react-signals-plot,yes,yes,1,1.9.1,no,yes,locked=1.9.1 < fixed=1.12.1 → still exposed
+serverless-log-forwarding-alias-patched,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,287.0,active,jishnu-mohan/serverless-log-forwarding-alias-patched,no,no,,,,,repo not found or private
+ssg,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,*,306.0,active,sw-yx/ssg,yes,no,,,,,no package-lock.json at repo root
+swagger-extra,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.9.2,260.0,active,ysdyyy/swagger-extra,yes,no,,,,,no package-lock.json at repo root
+imfo,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.12.0,72.0,active,briancsparks/imfo,yes,yes,1,1.12.1,yes,no,locked=1.12.1 >= fixed=1.12.1 → functionally safe
+drive,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,>=1.2.3,3327.0,dormant,cstivers78/drive,yes,no,,,,,no package-lock.json at repo root
+superjs-validate,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,*,2164.0,dormant,asleepinglion/superjs-validate,yes,no,,,,,no package-lock.json at repo root
+nxus-users,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.7.0,549.0,dormant,nxus/users,yes,yes,1,1.8.3,no,yes,locked=1.8.3 < fixed=1.12.1 → still exposed
+twine_to_json,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,1827.0,dormant,tinwatchman/twinetojson,yes,no,,,,,no package-lock.json at repo root
+meta4qa-common,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,1407.0,dormant,troven/meta4qa-common,yes,no,,,,,no package-lock.json at repo root
+heimdall-s3,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,1898.0,dormant,wdalmut/heimdall-s3,yes,no,,,,,no package-lock.json at repo root
+use-iconfonts,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,1334.0,dormant,rockywu/use-iconfonts,yes,no,,,,,no package-lock.json at repo root
+sails-parse,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,*,2739.0,dormant,murilopolese/sails-parse,yes,no,,,,,no package-lock.json at repo root
+react-eui,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,1351.0,dormant,guoyao/react-eui,yes,no,,,,,no package-lock.json at repo root
+grunt-underscore-compiler,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.7.0,2136.0,dormant,bubkoo/grunt-underscore-compiler,yes,no,,,,,no package-lock.json at repo root
+grunt-remcss,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.6.0,2610.0,dormant,minmur/grunt-remcss,no,no,,,,,repo not found or private
+crawler-hangzhou,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,1325.0,dormant,xjchenhao/crawler-hangzhou,yes,no,,,,,no package-lock.json at repo root
+nf-workflow-ui,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,735.0,dormant,Netflix/conductor,yes,no,,,,,no package-lock.json at repo root
+amor-grapesjs,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.9.1,597.0,dormant,artf/grapesjs,yes,no,,,,,no package-lock.json at repo root
+random-google-font,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1,1670.0,dormant,mhulse/random-google-font,yes,no,,,,,no package-lock.json at repo root
+btljs,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,2131.0,dormant,joesonw/node-btl,yes,no,,,,,no package-lock.json at repo root
+chatops-knight-js,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.29.1,55.0,active,rod4n4m1/chatops-knight-js,yes,yes,2,2.29.1,no,yes,locked=2.29.1 < fixed=2.29.2 → still exposed
+vue2-daterange-picker,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.24.0,141.0,active,Innologica/vue2-daterange-picker,yes,no,,,,,no package-lock.json at repo root
+formula-values,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.22.1,109.0,active,cityheroes/formula-values,yes,yes,1,,,,moment not found in lockfile
+obniz-cli,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.24.0,88.0,active,obniz/obniz-cli,yes,no,,,,,no package-lock.json at repo root
+@vladbasin/strong-api-middleware,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.29.1,10.0,active,vladbasin/strong-api-middleware,no,no,,,,,repo not found or private
+wy-npm-demo,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.29.1,353.0,active,Wang9977/wy-npm-demo,yes,yes,1,2.29.1,no,yes,locked=2.29.1 < fixed=2.29.2 → still exposed
+@types/alks-node,GHSA-8hfj-j24r-96c4,moment,2.29.2,>=2.15.2,271.0,active,DefinitelyTyped/DefinitelyTyped,yes,no,,,,,no package-lock.json at repo root
+@steedos-ui/builder-viz-lib,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.29.1,4.0,active,steedos/app-builder,no,no,,,,,repo not found or private
+video-parser,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.10.3,181.0,active,egg-/video-parser,yes,no,,,,,no package-lock.json at repo root
+homebridge-jablotron-2rev,GHSA-8hfj-j24r-96c4,moment,2.29.2,>=2.11.2,66.0,active,m0bYczE/homebridge-jablotron-alarm,yes,no,,,,,no package-lock.json at repo root
+node-red-contrib-ui_status_chart,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.29.1,306.0,active,sanlike0911/node-red-contrib-ui_status_chart,yes,no,,,,,no package-lock.json at repo root
+mongodb-logger-winston,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.29.1,11.0,active,i-am-vivek/mongodb-logger,yes,yes,1,2.29.1,no,yes,locked=2.29.1 < fixed=2.29.2 → still exposed
+@hasura/console-oss,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.26.0,357.0,active,hasura/graphql-engine,yes,no,,,,,no package-lock.json at repo root
+smc-util,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.27.0,245.0,active,sagemathinc/cocalc,yes,no,,,,,no package-lock.json at repo root
+jsonresume-theme-spartan-projects,GHSA-8hfj-j24r-96c4,moment,2.29.2,>=2.24.0,287.0,active,grossmail1/jsonresume-theme-spartan-projects,yes,no,,,,,no package-lock.json at repo root
+weacast-probe,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.18.1,20.0,active,weacast/weacast-probe,yes,no,,,,,no package-lock.json at repo root
+bobril-build,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.10.6,79.0,active,bobril/bbcore,yes,no,,,,,no package-lock.json at repo root
+jsonresume-theme-ks,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.17.1,39.0,active,Abelardo92K/jsonresume-theme-ks,yes,yes,1,2.29.1,no,yes,locked=2.29.1 < fixed=2.29.2 → still exposed
+@akiroz/simple-ftpd,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.17.1,352.0,active,kamicane/simple-ftpd,yes,no,,,,,no package-lock.json at repo root
+remote.it,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.23.0,66.0,active,remoteit/remote.it.js,no,no,,,,,repo not found or private
+node-red-contrib-tplink,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.20.1,568.0,dormant,caseyjhol/node-red-contrib-tplink,yes,yes,1,2.24.0,no,yes,locked=2.24.0 < fixed=2.29.2 → still exposed
+generator-project-journal,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.10.6,2434.0,dormant,diagramatics/generator-project-journal,yes,no,,,,,no package-lock.json at repo root
+concordance,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.18.1,387.0,dormant,concordancejs/concordance,yes,no,,,,,no package-lock.json at repo root
+plataformabr-util-helper,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.24.0,723.0,dormant,dpguerra/plataformabr-util-helper,no,no,,,,,repo not found or private
+visma-sign-client-utils,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.20.1,1515.0,dormant,Metatavu/visma-sign-client-utils,yes,yes,1,2.20.1,no,yes,locked=2.20.1 < fixed=2.29.2 → still exposed
+akyuu,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.13.0,1624.0,dormant,akyuujs/akyuu,yes,no,,,,,no package-lock.json at repo root
+@joi/date,GHSA-8hfj-j24r-96c4,moment,2.29.2,2.x.x,370.0,dormant,sideway/joi-date,yes,no,,,,,no package-lock.json at repo root
+callbox-sequelize,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.22.2,627.0,dormant,sequelize/sequelize,yes,no,,,,,no package-lock.json at repo root
+alpaca-ui,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.27.0,541.0,dormant,alpaca-ui/alpaca-ui,no,no,,,,,repo not found or private
+skyer,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.14.1,2083.0,dormant,skyerjs/skyer,yes,no,,,,,no package-lock.json at repo root
+@raydeck/node-quickbooks,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.19.3,1054.0,dormant,mcohen01/node-quickbooks,yes,yes,3,,,,moment not found in lockfile
+clussh,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.20.1,1426.0,dormant,nodys/clussh,yes,yes,1,2.20.1,no,yes,locked=2.20.1 < fixed=2.29.2 → still exposed
+@ngodn/apostrophe,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.23.0,963.0,dormant,apostrophecms/apostrophe,yes,no,,,,,no package-lock.json at repo root
+@sa-labs/leo-core,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.10.6,1789.0,dormant,superawesomelabs/leo,yes,no,,,,,no package-lock.json at repo root
+mongodb-logger-winston,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.1,104.0,active,i-am-vivek/mongodb-logger,yes,yes,1,2.29.1,no,yes,locked=2.29.1 < fixed=2.29.4 → still exposed
+yyyymm,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.1,210.0,active,lsshenrique/yyyymm,yes,yes,1,2.29.1,no,yes,locked=2.29.1 < fixed=2.29.4 → still exposed
+bluesky-logger,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.1,217.0,active,blueskyfish/bluesky-logger,no,no,,,,,repo not found or private
+react-native-calendars-ai,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.24.0,27.0,active,wix/react-native-calendars,yes,no,,,,,no package-lock.json at repo root
+cdc-bot.js,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.1,283.0,active,cdc-bot-js-npm/cdc-bot.js,no,no,,,,,repo not found or private
+vite-plugin-typescript-vue-checker,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.1,203.0,active,JumiRay/vite-plugin-typescript-vue-checker,yes,yes,2,2.29.1,no,yes,locked=2.29.1 < fixed=2.29.4 → still exposed
+@jatsri/js-html-css-playground,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.1,335.0,active,jatsri/playground,no,no,,,,,repo not found or private
+calculating-date,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.3,69.0,active,YadBro/Calculating-Date,yes,yes,2,2.29.3,no,yes,locked=2.29.3 < fixed=2.29.4 → still exposed
+node-red-contrib-time-range-switch,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.1,109.0,active,biddster/node-red-contrib-time-range-switch,yes,yes,1,2.29.1,no,yes,locked=2.29.1 < fixed=2.29.4 → still exposed
+nxus-mailer,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.14.1,290.0,active,nxus/mailer,yes,yes,1,2.29.1,no,yes,locked=2.29.1 < fixed=2.29.4 → still exposed
+orgamy-front-utils,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.1,287.0,active,Orgamy/front-utils,no,no,,,,,repo not found or private
+react-native-week-view-week-index-only,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.19.3,61.0,active,hoangnm/react-native-week-view,yes,no,,,,,no package-lock.json at repo root
+@aesop-engineering/gel,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.24.0,16.0,active,aesop/aesop-gel,no,no,,,,,repo not found or private
+@bugcrowd/briareus,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.24.0,314.0,active,bugcrowd/briareus,no,no,,,,,repo not found or private
+@energyaspects/deer-park,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.24.0,358.0,active,energyaspects/deer-park,no,no,,,,,repo not found or private
+@contentful/field-editor-date,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.20.0,14.0,active,contentful/field-editors,yes,no,,,,,no package-lock.json at repo root
+@zonxt/naive-ui-x,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.3,28.0,active,zonxt-com/zxt-naive-ui-x,no,no,,,,,repo not found or private
+super-contentful,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.23.0,1253.0,dormant,selina-dev/super-contentful,no,no,,,,,repo not found or private
+react-custom-date-picker,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.22.1,1424.0,dormant,austinChappell/react-custom-date-picker,yes,yes,1,2.22.2,no,yes,locked=2.22.2 < fixed=2.29.4 → still exposed
+contentful-sync,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.24.0,896.0,dormant,HiCommon/contentful-sync,yes,no,,,,,no package-lock.json at repo root
+ion2-calendar,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.19.3,613.0,dormant,HsuanXyz/ion2-calendar,yes,no,,,,,no package-lock.json at repo root
+souky-compoments,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.18.1,929.0,dormant,souky/souky-vue-el-compoments,yes,yes,1,2.24.0,no,yes,locked=2.24.0 < fixed=2.29.4 → still exposed
+react-native-zero-calendar,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.18.1,1842.0,dormant,shinyj9238/react-native-zero-calendar,yes,no,,,,,no package-lock.json at repo root
+blue-button-util,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.10.3,2568.0,dormant,amida-tech/blue-button-util,yes,yes,2,2.29.4,yes,no,locked=2.29.4 >= fixed=2.29.4 → functionally safe
+supperformjs,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.1,570.0,dormant,formio/formio.js,yes,yes,3,2.30.1,yes,no,locked=2.30.1 >= fixed=2.29.4 → functionally safe
+@stickyboard/recharts,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.24.0,862.0,dormant,soaple/stickyboard-recharts,yes,no,,,,,no package-lock.json at repo root
+phonenumber-now,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.26.0,753.0,dormant,kumaravel95/phonenumber-now,yes,yes,1,2.26.0,no,yes,locked=2.26.0 < fixed=2.29.4 → still exposed
+react-native-gifted-form-fix,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.19.1,815.0,dormant,FaridSafi/react-native-gifted-form,yes,no,,,,,no package-lock.json at repo root
+@nemo.travel/react-datepicker,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.20.1,1365.0,dormant,Hacker0x01/react-datepicker,yes,no,,,,,no package-lock.json at repo root
+pipes-sdk,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.10.3,2375.0,dormant,ibm-cds-labs/pipes-sdk,yes,no,,,,,no package-lock.json at repo root
+evmd-sfa-lib-db-streamer,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.11.2,921.0,dormant,evansiroky/db-streamer,yes,no,,,,,no package-lock.json at repo root
+fitness-macros-calculator,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.27.0,712.0,dormant,derfmilo/fitness-macros-calculator,yes,yes,2,2.22.0,no,yes,locked=2.22.0 < fixed=2.29.4 → still exposed
+@webantic/datepicker,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.19.3,1328.0,dormant,webantic/webantic-datepicker,yes,no,,,,,no package-lock.json at repo root
+brslint,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,354.0,active,nbcnews/brslint,yes,yes,1,1.2.3,no,yes,locked=1.2.3 < fixed=1.2.6 → still exposed
+electron-pdf,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,163.0,active,fraserxu/electron-pdf,yes,yes,2,1.2.6,yes,no,locked=1.2.6 >= fixed=1.2.6 → functionally safe
+indent-string,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.1.0,335.0,active,sindresorhus/indent-string,yes,no,,,,,no package-lock.json at repo root
+hof-sas-build,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,260.0,active,UKHomeOfficeForms/hof-build,yes,no,,,,,no package-lock.json at repo root
+tiny-module-compiler,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,127.0,active,little-core-labs/tiny-module-compiler,yes,no,,,,,no package-lock.json at repo root
+sphere-product-type-export,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,284.0,active,sphereio/sphere-product-type-export,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.6 → still exposed
+package-dependency-graph,GHSA-xvch-5gv4-984h,minimist,1.2.6,1,2.0,active,plantain-00/package-dependency-graph,yes,no,,,,,no package-lock.json at repo root
+kunta-api-www,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,269.0,active,Metatavu/kunta-api-www,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.6 → still exposed
+no-unused-export,GHSA-xvch-5gv4-984h,minimist,1.2.6,1,35.0,active,plantain-00/no-unused-export,yes,no,,,,,no package-lock.json at repo root
+tpc-graphql-markdown,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,204.0,active,exogen/graphql-markdown,yes,no,,,,,no package-lock.json at repo root
+tape-index,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,163.0,active,medikoo/tape-index,yes,no,,,,,no package-lock.json at repo root
+ez-localize,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.1.1,154.0,active,mWater/ez-localize,yes,yes,3,1.1.1,no,yes,locked=1.1.1 < fixed=1.2.6 → still exposed
+cyclops-infobook-html,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,8.0,active,CyclopsMC/infobook-html,yes,yes,3,1.2.8,yes,no,locked=1.2.8 >= fixed=1.2.6 → functionally safe
+gulp-tinypng-extended-pro,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,311.0,active,aaronlam/gulp-tinypng-extended-pro,yes,yes,1,1.2.3,no,yes,locked=1.2.3 < fixed=1.2.6 → still exposed
+wx-ci,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,141.0,active,jaluik/wx-ci,yes,no,,,,,no package-lock.json at repo root
+reevoo-ping.js,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.2,115.0,active,reevoo/reevoo-ping.js,yes,no,,,,,no package-lock.json at repo root
+@jdxcode/postcss-modules-resolve-imports,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,167.0,active,css-modules/postcss-modules-resolve-imports,yes,no,,,,,no package-lock.json at repo root
+jirax,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,98.0,active,junipdewan/jirax,yes,yes,2,1.2.6,yes,no,locked=1.2.6 >= fixed=1.2.6 → functionally safe
+@nzilbb/labbcat,GHSA-xvch-5gv4-984h,minimist,1.2.6,>=0.2.1,295.0,active,nzilbb/labbcat-js,yes,yes,3,1.2.6,yes,no,locked=1.2.6 >= fixed=1.2.6 → functionally safe
+@garyos/mode-grammar-builder,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,173.0,active,gary-ascuy/mode-grammar-builder,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.6 → still exposed
+aws-kinesis-agg,GHSA-xvch-5gv4-984h,minimist,1.2.6,>=0.2.1,45.0,active,awslabs/kinesis-aggregation,yes,no,,,,,no package-lock.json at repo root
+require-lint,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,319.0,active,Tabcorp/require-lint,yes,yes,1,1.2.5,no,yes,locked=1.2.5 < fixed=1.2.6 → still exposed
+@propelics/upload-apperian,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,274.0,active,propelics/upload-apperian,yes,yes,2,1.2.5,no,yes,locked=1.2.5 < fixed=1.2.6 → still exposed
+amap-clawer,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,337.0,active,HPDell/download-gaode-poi,yes,no,,,,,no package-lock.json at repo root
+@zkochan/pnpm,GHSA-xvch-5gv4-984h,minimist,1.2.6,*,73.0,active,pnpm/pnpm,yes,no,,,,,no package-lock.json at repo root
+types-as-schema,GHSA-xvch-5gv4-984h,minimist,1.2.6,1,24.0,active,plantain-00/types-as-schema,yes,no,,,,,no package-lock.json at repo root
+iex-sdk,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,335.0,active,sergki/iex-sdk,yes,yes,2,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.6 → still exposed
+prix-fixe,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,212.0,active,MikeHopcroft/PrixFixe,yes,yes,2,1.2.5,no,yes,locked=1.2.5 < fixed=1.2.6 → still exposed
+@darabonba/cli,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,183.0,active,aliyun/darabonba-cli,yes,yes,2,1.2.6,yes,no,locked=1.2.6 >= fixed=1.2.6 → functionally safe
+pino-elasticsearch-aws,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,1640.0,dormant,pinojs/pino-elasticsearch,yes,no,,,,,no package-lock.json at repo root
+meteor-deploy-ssh,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.1.0,2613.0,dormant,Cerealkillerway/MeteorDeploy,yes,no,,,,,no package-lock.json at repo root
+hexo-to-s3,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,2147.0,dormant,matb/hexo-to-s3,yes,no,,,,,no package-lock.json at repo root
+new-work,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,1497.0,dormant,s3ththompson/new-work,yes,no,,,,,no package-lock.json at repo root
+webcoin-bridge,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,1982.0,dormant,mappum/webcoin-bridge,yes,no,,,,,no package-lock.json at repo root
+playstore,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,1162.0,dormant,tendadigital/playstore-cli,yes,no,,,,,no package-lock.json at repo root
+onward,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,1504.0,dormant,barrelstrength/onward,no,no,,,,,repo not found or private
+json-file-server,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.1.2,2411.0,dormant,Jayin/json-file-server,yes,no,,,,,no package-lock.json at repo root
+moli-init,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,1570.0,dormant,moli-cli/moli-init,yes,no,,,,,no package-lock.json at repo root
+blender,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.1.0,2738.0,dormant,salesforce-ux/blender,yes,no,,,,,no package-lock.json at repo root
+create-angular-2-app,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,1984.0,dormant,fix2015/create-angular-2-app,yes,no,,,,,no package-lock.json at repo root
+add-newlines,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,1769.0,dormant,perry-mitchell/add-newlines,yes,no,,,,,no package-lock.json at repo root
+triager,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.1.0,1771.0,dormant,jlipps/triager,yes,no,,,,,no package-lock.json at repo root
+@novo-learning/tsconfig-paths,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,450.0,dormant,dividab/tsconfig-paths,yes,no,,,,,no package-lock.json at repo root
+mobile-center-cli,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,1596.0,dormant,Microsoft/mobile-center-cli,yes,yes,2,1.2.6,yes,no,locked=1.2.6 >= fixed=1.2.6 → functionally safe
+async-define,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,374.0,dormant,sithmel/async-define,yes,no,,,,,no package-lock.json at repo root
+obfuscemail,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.1.0,2738.0,dormant,mhemmings/obfuscemail,yes,no,,,,,no package-lock.json at repo root
+arpen,GHSA-xvch-5gv4-984h,minimist,1.2.6,~1.2.0,1579.0,dormant,basarevych/arpen,yes,yes,1,0.0.8,no,yes,locked=0.0.8 < fixed=1.2.6 → still exposed
+blendid,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,765.0,dormant,vigetlabs/blendid,yes,no,,,,,no package-lock.json at repo root
+serverless-z,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,1810.0,dormant,stashimi/serverless-z,yes,no,,,,,no package-lock.json at repo root
+generator-slimphp,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,13.0,active,zguillez/generator-slimphp,yes,yes,2,1.2.5,yes,no,locked=1.2.5 >= fixed=1.2.3 → functionally safe
+tia,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,99.0,active,Dzenly/tia,yes,no,,,,,no package-lock.json at repo root
+@publicdomain/serverless,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,206.0,active,serverless/serverless,yes,yes,3,1.2.8,yes,no,locked=1.2.8 >= fixed=1.2.3 → functionally safe
+raidar,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.1.1,216.0,active,greguz/node-raidar,yes,yes,1,0.0.8,no,yes,locked=0.0.8 < fixed=1.2.3 → still exposed
+path-convert,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,74.0,active,liuwenzhuang/path-convert,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.3 → still exposed
+cordova-icon-android-fix,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,231.0,active,steppe87/cordova-icon,yes,no,,,,,no package-lock.json at repo root
+startd-server,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,230.0,active,mgrip/startd,yes,yes,1,1.2.3,yes,no,locked=1.2.3 >= fixed=1.2.3 → functionally safe
+cached-docker-build-push,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,69.0,active,devmasx/cached-docker-build-push,yes,no,,,,,no package-lock.json at repo root
+@ansonhkg/vue-example-component,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,174.0,active,Ansonhkg/vue-example-component,yes,no,,,,,no package-lock.json at repo root
+fil,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,293.0,active,ubenzer/fil,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.3 → still exposed
+g11n-pipeline,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,262.0,active,IBM-Cloud/gp-js-client,yes,no,,,,,no package-lock.json at repo root
+@levarne/cli,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,333.0,active,LeVarneBV/CLI,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.3 → still exposed
+cardea,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,145.0,active,nickmorell/cardea,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.3 → still exposed
+isomor-vue-app,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,37.0,active,apiel/isomor,yes,no,,,,,no package-lock.json at repo root
+workflowy-cli,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.1.0,231.0,active,lacinoire/worflowy-cli,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.3 → still exposed
+node-web-util,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,6.0,active,catcto/node-web-util,yes,no,,,,,no package-lock.json at repo root
+@ssangha/dnd,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,52.0,active,shsangha/React-DND,no,no,,,,,repo not found or private
+http-console2,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,73.0,active,mmalecki/http-console2,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.3 → still exposed
+design-system-lib,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,228.0,active,renangarciasoz/design-system-lib,yes,no,,,,,no package-lock.json at repo root
+render-dot,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,282.0,active,cancerberoSgx/univac,yes,yes,1,,,,minimist not found in lockfile
+sp-devops,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,217.0,active,joyblanks/sp-devops,yes,yes,1,1.2.3,yes,no,locked=1.2.3 >= fixed=1.2.3 → functionally safe
+gulp-tinypng-extended,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,196.0,active,nymo/gulp-tinypng-extended,yes,yes,1,1.2.3,yes,no,locked=1.2.3 >= fixed=1.2.3 → functionally safe
+azure-bake,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,17.0,active,HomecareHomebase/azure-bake,yes,yes,3,1.2.6,yes,no,locked=1.2.6 >= fixed=1.2.3 → functionally safe
+dusp,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,349.0,active,joelyjoel/dusp,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.3 → still exposed
+puppeteer-kiosk,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,202.0,active,regular/puppeteer-kiosk,yes,yes,3,1.2.8,yes,no,locked=1.2.8 >= fixed=1.2.3 → functionally safe
+simple-as-fuck-blog-system,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,678.0,dormant,farskid/simple-as-fuck-blog-system,no,no,,,,,repo not found or private
+github-changelogs-maker,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,567.0,dormant,onmyway133/github-changelogs-maker,yes,yes,1,1.2.3,yes,no,locked=1.2.3 >= fixed=1.2.3 → functionally safe
+resume-export-pdf,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,598.0,dormant,mpontus/resume-tools,yes,no,,,,,no package-lock.json at repo root
+electron-download-tf,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,953.0,dormant,electron-userland/electron-download,yes,no,,,,,no package-lock.json at repo root
+kebap,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,797.0,dormant,xxczaki/kebap,no,no,,,,,repo not found or private
+somata-registry,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,1.2.x,501.0,dormant,somata/somata-registry,yes,no,,,,,no package-lock.json at repo root
+ecosystem-docs,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.1.1,1468.0,dormant,hughsk/ecosystem-docs,yes,no,,,,,no package-lock.json at repo root
+pugcompiler,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,788.0,dormant,ctrlaltdev/pug-compiler,yes,no,,,,,no package-lock.json at repo root
+textio-s3-deploy,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.1.1,421.0,dormant,import-io/s3-deploy,no,no,,,,,repo not found or private
+codetron,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.1.1,1513.0,dormant,ilbesculpi/codetron,yes,no,,,,,no package-lock.json at repo root
+itunes-info,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,1075.0,dormant,Jense5/itunes-info,no,no,,,,,repo not found or private
+chordsheet-cli,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,1227.0,dormant,gldraphael/chordsheet-cli,yes,no,,,,,no package-lock.json at repo root
+auto-stage,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,1582.0,dormant,seikho/auto-stage,yes,no,,,,,no package-lock.json at repo root
+canadian-pub,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,~1.2.0,462.0,dormant,vweevers/canadian-pub,yes,no,,,,,no package-lock.json at repo root
+coinhive,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,837.0,dormant,cazala/coin-hive,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.3 → still exposed
+react-quick,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,1233.0,dormant,dralletje/react-quick,no,no,,,,,repo not found or private
+voynichjs,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.1.1,1776.0,dormant,jasonbaker/voynichjs,yes,no,,,,,no package-lock.json at repo root
+electron-start,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,499.0,dormant,joshwnj/electron-start,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.3 → still exposed
+storeai.cli,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,1242.0,dormant,jloveric/storeai.cli,no,no,,,,,repo not found or private
+watch,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,1141.0,dormant,mikeal/watch,yes,no,,,,,no package-lock.json at repo root
+b5r-bonjour,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.8,14.0,active,raphpare/bonjour,yes,no,,,,,no package-lock.json at repo root
+@auto-canary/twitter,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.0.0,50.0,active,intuit/auto,yes,no,,,,,no package-lock.json at repo root
+@alectalisman/preconstruct-cli,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.4,141.0,active,preconstruct/preconstruct.git,no,no,,,,,repo not found or private
+serverless-plugin-custom-domain,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.1.1,191.0,active,dougmoscrop/serverless-plugin-custom-domain,yes,yes,2,7.5.2,yes,no,locked=7.5.2 >= fixed=7.5.2 → functionally safe
+nw-react-scripts,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.5,19.0,active,naviapps/create-nw-react-app,yes,no,,,,,no package-lock.json at repo root
+marvin-auth-kit,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.5,111.0,active,VITO-RMA/marvin-auth-kit,no,no,,,,,repo not found or private
+syrhub,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.8,207.0,active,jchwl0527/Hexo_Blog_vercel,no,no,,,,,repo not found or private
+zjslqshqz-docma,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.5.0,44.0,active,zjslqshqz/docma,yes,yes,2,7.5.0,no,yes,locked=7.5.0 < fixed=7.5.2 → still exposed
+@safe-global/safe-core-sdk-utils,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.8,56.0,active,safe-global/safe-core-sdk,yes,no,,,,,no package-lock.json at repo root
+sahebdev-react-scripts,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.5,343.0,active,sahebmohammadi/create-react-app,yes,no,,,,,no package-lock.json at repo root
+@rwinwij/safe-deployments,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.7,42.0,active,Rwinwij/safe-deployments,yes,no,,,,,no package-lock.json at repo root
+@ouihelp-npm/react-scripts,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.5,170.0,active,facebook/create-react-app,yes,no,,,,,no package-lock.json at repo root
+eslint-config-superology-vue-typescript,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.8,29.0,active,momo-gg/eslint-config-superology-vue-typescript,yes,yes,3,7.3.8,no,yes,locked=7.3.8 < fixed=7.5.2 → still exposed
+solidity-coverage,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.4,286.0,active,sc-forks/solidity-coverage,yes,no,,,,,no package-lock.json at repo root
+@siss/cli-prepare,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.8,70.0,active,smarts-isoftstone/home,no,no,,,,,repo not found or private
+lambdatest-cypress-cli,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.5,16.0,active,LambdaTest/lambdatest-cypress-cli,yes,yes,3,7.7.3,yes,no,locked=7.7.3 >= fixed=7.5.2 → functionally safe
+@algoux/standard-ranklist-renderer-component,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.7,10.0,active,algoux/standard-ranklist-renderer-component,yes,no,,,,,no package-lock.json at repo root
+check-kit,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.7,349.0,active,appcelerator/check-kit,yes,no,,,,,no package-lock.json at repo root
+jwt-shim,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.8,121.0,active,BeenaCelin/node-jsonwebtoken,yes,yes,2,7.3.8,no,yes,locked=7.3.8 < fixed=7.5.2 → still exposed
+svelte-searchable-select,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.8,138.0,active,ariferol01/svelte-searchable-select,yes,yes,2,7.3.8,no,yes,locked=7.3.8 < fixed=7.5.2 → still exposed
+release-it-workspaces,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.7,350.0,active,gabrielcsapo/release-it-workspaces,yes,yes,2,7.3.7,no,yes,locked=7.3.7 < fixed=7.5.2 → still exposed
+@honsop/ledger-amino,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.2,327.0,active,CosmWasm/cosmjs,yes,no,,,,,no package-lock.json at repo root
+appium-android-driver,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.0.0,1.0,active,appium/appium-android-driver,yes,no,,,,,no package-lock.json at repo root
+version-router-express,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.5,722.0,dormant,roiperlman/express-version-router,no,no,,,,,repo not found or private
+@withbluedot/kg-markdown-html-renderer,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.4,769.0,dormant,TryGhost/Koenig,yes,no,,,,,no package-lock.json at repo root
+@cardstack/hub,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.5,545.0,dormant,cardstack/cardstack,yes,no,,,,,no package-lock.json at repo root
+http-get,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,>=1.0.13,3696.0,dormant,SaltwaterC/http-get,yes,no,,,,,no package-lock.json at repo root
+node-red-dev,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.5,503.0,dormant,node-red/node-red-dev-cli,yes,yes,2,7.3.5,no,yes,locked=7.3.5 < fixed=7.5.2 → still exposed
+crq,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.2,1015.0,dormant,Cranq-io/crq,no,no,,,,,repo not found or private
+typescript-dart,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.1.1,1260.0,dormant,paraself/typescript-dart,no,no,,,,,repo not found or private
+@luciana001/holidates,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.5,792.0,dormant,Luciana001/--CLI,yes,yes,1,7.3.5,no,yes,locked=7.3.5 < fixed=7.5.2 → still exposed
+@zougt/sass-loader,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.2,828.0,dormant,GitOfZGT/sass-loader,yes,yes,1,7.3.4,no,yes,locked=7.3.4 < fixed=7.5.2 → still exposed
+node-red-contrib-alexa-smart-home,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.2,593.0,dormant,coldfire84/node-red-contrib-alexa-home-skill-v3,yes,yes,1,7.3.5,no,yes,locked=7.3.5 < fixed=7.5.2 → still exposed
+gxzjs,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.5,657.0,dormant,zh-D/gxz,yes,yes,1,,,,semver not found in lockfile
+@wind-webcli/get-npm-info,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.7,425.0,dormant,wind-test/cli-test-bylerna,yes,yes,1,7.3.7,no,yes,locked=7.3.7 < fixed=7.5.2 → still exposed
+lethanhhung,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,282.0,active,lethanhhung275/react-to-do-list,yes,yes,1,0.21.0,no,yes,locked=0.21.0 < fixed=0.21.2 → still exposed
+nilesh-maurya,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,307.0,active,nilesh-maurya/nilesh,no,no,,,,,repo not found or private
+hearth-address-resolver,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,117.0,active,heyhearth/hearth-address-resolver,no,no,,,,,repo not found or private
+todo-today,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,268.0,active,cmlarsen/todo-today,yes,no,,,,,no package-lock.json at repo root
+fusion-plugin-connected-react-router,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,1.0,active,fusionjs/fusionjs,yes,no,,,,,no package-lock.json at repo root
+react-query-pro,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,265.0,active,FutureX-Open-Source/react-query-pro,yes,no,,,,,no package-lock.json at repo root
+paypal-api,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,139.0,active,Androz2091/paypal-api,yes,no,,,,,no package-lock.json at repo root
+buggy-listener-express,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,276.0,active,brunodmsi/buggy-listener-express,yes,no,,,,,no package-lock.json at repo root
+aoc-doc-migration,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,295.0,active,juanantoniodamianv/aoc-doc-migration,no,no,,,,,repo not found or private
+git-smelt,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,286.0,active,konrad-szychowiak/git-smelt,yes,no,,,,,no package-lock.json at repo root
+testrail-reporter-with-flag-for-cypress,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,135.0,active,thinkific/testrail-reporter-with-flag-for-cypress,no,no,,,,,repo not found or private
+expr-taskcli,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,162.0,active,yjhatfdu/taskcli,yes,yes,1,0.21.0,no,yes,locked=0.21.0 < fixed=0.21.2 → still exposed
+swagger-schema-extractor,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,268.0,active,quantumsheep/swagger-schema-extractor,yes,yes,1,0.21.0,no,yes,locked=0.21.0 < fixed=0.21.2 → still exposed
+@yunyoujun/douban-spider,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,160.0,active,YunYouJun/baidu-image-spider,yes,no,,,,,no package-lock.json at repo root
+jsonphapi,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,303.0,active,Ey-Jay/jsonplaceholderapi-js,yes,yes,2,0.21.0,no,yes,locked=0.21.0 < fixed=0.21.2 → still exposed
+@chainsafe/lodestar-spec-test-util,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,1.0,active,ChainSafe/lodestar,yes,no,,,,,no package-lock.json at repo root
+convoworks-webchat,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,282.0,active,tolecar/convoworks-webchat,yes,no,,,,,no package-lock.json at repo root
+redux-saga-requests,GHSA-cph5-m8f7-6c5x,axios,0.21.2,>=0.16.0,528.0,dormant,klis87/redux-saga-requests,yes,no,,,,,no package-lock.json at repo root
+@codetanzania/ewea-api-states,GHSA-cph5-m8f7-6c5x,axios,0.21.2,>=0.19.2,435.0,dormant,CodeTanzania/ewea-api-states,yes,yes,2,0.21.1,no,yes,locked=0.21.1 < fixed=0.21.2 → still exposed
+hypixel-api-typescript,GHSA-cph5-m8f7-6c5x,axios,0.21.2,>=0.19.2,503.0,dormant,unaussprechlich/Hypixel-API-typescript,yes,yes,1,0.19.2,no,yes,locked=0.19.2 < fixed=0.21.2 → still exposed
+financialmodelingprep,GHSA-cph5-m8f7-6c5x,axios,0.21.2,>=0.19.2,380.0,dormant,patelneel55/financialmodelingprep,yes,no,,,,,no package-lock.json at repo root
+@mrpaaj/vue-datatable,GHSA-cph5-m8f7-6c5x,axios,0.21.2,>=0.18,812.0,dormant,jjcsinke/vue-datatable,no,no,,,,,repo not found or private
+@mm0202/remote-file,GHSA-cph5-m8f7-6c5x,axios,0.21.2,latest,500.0,dormant,mm0202/remote-file,yes,no,,,,,no package-lock.json at repo root
+react-strap-table,GHSA-cph5-m8f7-6c5x,axios,0.21.2,>=0.18.1,392.0,dormant,AsemAlalami/react-strap-table,yes,yes,1,0.19.2,no,yes,locked=0.19.2 < fixed=0.21.2 → still exposed
+redux-saga-requests-fetch,GHSA-cph5-m8f7-6c5x,axios,0.21.2,>=0.16.0,528.0,dormant,klis87/redux-saga-requests,yes,no,,,,,no package-lock.json at repo root
+@neekojs/utils,GHSA-cph5-m8f7-6c5x,axios,0.21.2,0,640.0,dormant,neekojs/utils,yes,no,,,,,no package-lock.json at repo root
+axios-request-recorder,GHSA-cph5-m8f7-6c5x,axios,0.21.2,0.x.x,1539.0,dormant,rawphp/axios-request-recorder,yes,no,,,,,no package-lock.json at repo root
+portainer-client,GHSA-cph5-m8f7-6c5x,axios,0.21.2,>=0.18.1,784.0,dormant,webd97/portainer-client,no,no,,,,,repo not found or private
+instafeed-node-js,GHSA-cph5-m8f7-6c5x,axios,0.21.2,>=0.8.0,407.0,dormant,dinomastrianni/instafeed-node-js,yes,yes,1,0.19.2,no,yes,locked=0.19.2 < fixed=0.21.2 → still exposed
+@jadepool/saas-sdk,GHSA-cph5-m8f7-6c5x,axios,0.21.2,>=0.18.1,442.0,dormant,nbltrust/hashkey-custody-sdk-nodejs,yes,yes,1,0.19.0,no,yes,locked=0.19.0 < fixed=0.21.2 → still exposed
+citi-oauth,GHSA-cph5-m8f7-6c5x,axios,0.21.2,latest,654.0,dormant,Jeff-Tian/citi-oauth,no,no,,,,,repo not found or private
+swagger-request-gen,GHSA-cph5-m8f7-6c5x,axios,0.21.2,latest,408.0,dormant,ShenJack/swagger-request-gen,yes,yes,1,0.19.2,no,yes,locked=0.19.2 < fixed=0.21.2 → still exposed
+@jeff-tian/uni,GHSA-cph5-m8f7-6c5x,axios,0.21.2,latest,779.0,dormant,Jeff-Tian/uni,no,no,,,,,repo not found or private
+@tides/buoys,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,4.0,active,gretzky/tides,no,no,,,,,repo not found or private
+md-links-solex,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,42.0,active,SolMarina/SCL014-md-links,yes,yes,1,,,,axios not found in lockfile
+vue-wwl-cms,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,10.0,active,cherish-wwl/vue-wwl-cms,yes,yes,1,0.21.1,yes,no,locked=0.21.1 >= fixed=0.21.1 → functionally safe
+vuepress-plugin-apidocs,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,46.0,active,appcelerator/docs-devkit,yes,no,,,,,no package-lock.json at repo root
+inspectapi,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,16.0,active,rabin999/inspectapi,no,no,,,,,repo not found or private
+@mm0202/remote-file,GHSA-4w2v-q235-vp99,axios,0.21.1,latest,260.0,active,mm0202/remote-file,yes,no,,,,,no package-lock.json at repo root
+dy-request,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,20.0,active,hoangthanh751996/dy-request,yes,no,,,,,no package-lock.json at repo root
+ticktask,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,63.0,active,henrikcoll/ticktask-cli,no,no,,,,,repo not found or private
+facefun,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,25.0,active,theabbie/facefun,yes,yes,1,0.21.0,no,yes,locked=0.21.0 < fixed=0.21.1 → still exposed
+@afriswap/rate-converter,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,4.0,active,BlockAfric/rate-converter,no,no,,,,,repo not found or private
+two-step-auth,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,27.0,active,saran-surya/two-step-auth,yes,yes,1,0.21.0,no,yes,locked=0.21.0 < fixed=0.21.1 → still exposed
+simply-react-forms,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,65.0,active,Simply-Development/React-Forms,no,no,,,,,repo not found or private
+gittey,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,31.0,active,cmstead/gittey,yes,yes,3,0.21.0,no,yes,locked=0.21.0 < fixed=0.21.1 → still exposed
+syl-avue-form-design,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,25.0,active,sscfaith/avue-form-design,yes,no,,,,,no package-lock.json at repo root
+@malereg/aowatch-client,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,1.0,active,maschinenlesbareregierung/aowatch-client,yes,no,,,,,no package-lock.json at repo root
+@zqr33/lvlup.js,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,54.0,active,zqr33/lvlup.js,yes,yes,1,0.21.0,no,yes,locked=0.21.0 < fixed=0.21.1 → still exposed
+@safestream/safestream-javascript-sdk,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,52.0,active,shiftio/safestream-javascript-sdk,yes,yes,1,0.21.0,no,yes,locked=0.21.0 < fixed=0.21.1 → still exposed
+mapboxed,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,4.0,active,dkaoster/mapboxed,yes,yes,1,1.6.0,yes,no,locked=1.6.0 >= fixed=0.21.1 → functionally safe
+@herlinus/coloquent,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.18.1,95.0,active,Herlinus/coloquent,yes,yes,1,0.19.0,no,yes,locked=0.19.0 < fixed=0.21.1 → still exposed
+pointercrate-js,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,8.0,active,kyurime/pointercrate-js,yes,yes,2,0.21.0,no,yes,locked=0.21.0 < fixed=0.21.1 → still exposed
+lsbc-design,GHSA-4w2v-q235-vp99,axios,0.21.1,*,66.0,active,ZhouWeicheng90/lsbc-design,yes,yes,1,0.20.0,no,yes,locked=0.20.0 < fixed=0.21.1 → still exposed
+@amory/image-sqip,GHSA-4w2v-q235-vp99,axios,0.21.1,latest,969.0,dormant,gatsbyjs/gatsby,yes,no,,,,,no package-lock.json at repo root
+citi-oauth,GHSA-4w2v-q235-vp99,axios,0.21.1,latest,414.0,dormant,Jeff-Tian/citi-oauth,no,no,,,,,repo not found or private
+eos-receipt,GHSA-4w2v-q235-vp99,axios,0.21.1,*,730.0,dormant,EOS-Nation/eos-receipt,yes,no,,,,,no package-lock.json at repo root
+homebridge-futurenow,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.17,1101.0,dormant,juhaniemi/homebridge-futurenow,yes,no,,,,,no package-lock.json at repo root
+@billypilgrim/dspace-rest-js,GHSA-4w2v-q235-vp99,axios,0.21.1,latest,881.0,dormant,vit/dspace-rest-js,yes,yes,1,0.17.1,no,yes,locked=0.17.1 < fixed=0.21.1 → still exposed
+sprintify-formly,GHSA-4w2v-q235-vp99,axios,0.21.1,0.*,756.0,dormant,witify/formly,yes,no,,,,,no package-lock.json at repo root
+ecomplus-app-auth,GHSA-4w2v-q235-vp99,axios,0.21.1,0.x,769.0,dormant,ecomclub/ecomplus-auth-node,yes,yes,2,1.13.6,yes,no,locked=1.13.6 >= fixed=0.21.1 → functionally safe
+rejoiner,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.18.1,529.0,dormant,saschabratton/rejoiner-node,yes,yes,3,1.13.6,yes,no,locked=1.13.6 >= fixed=0.21.1 → functionally safe
+sample_react_library_bargeron,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.18.1,397.0,dormant,NGimhana/sample_react_component_library_boilerplate,yes,yes,1,0.19.0,no,yes,locked=0.19.0 < fixed=0.21.1 → still exposed
+axios-offline,GHSA-4w2v-q235-vp99,axios,0.21.1,*,991.0,dormant,jonkofee/axios-offline,yes,no,,,,,no package-lock.json at repo root
+graphfront-ui,GHSA-4w2v-q235-vp99,axios,0.21.1,latest,863.0,dormant,jscomplete/graphfront-ui,yes,no,,,,,no package-lock.json at repo root
+compound-finance-cli,GHSA-4w2v-q235-vp99,axios,0.21.1,latest,739.0,dormant,yuma300/compound-finance-cli,no,no,,,,,repo not found or private
+api_ocr_space,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.18.1,426.0,dormant,Cyb3rN4u7/api_ocr_space,yes,yes,1,0.21.1,yes,no,locked=0.21.1 >= fixed=0.21.1 → functionally safe
+oracleepmcloud,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.19.0,529.0,dormant,ChrisJolie/oracleepmcloud,yes,yes,1,0.19.0,no,yes,locked=0.19.0 < fixed=0.21.1 → still exposed
+simple-react-dropzone,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.15,801.0,dormant,lucas-issa/simple-react-dropzone,yes,no,,,,,no package-lock.json at repo root
+curlirize-for-axios,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.19.0,446.0,dormant,delirius325/axios-curlirize,yes,no,,,,,no package-lock.json at repo root
+ethp,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.18.1,535.0,dormant,odv/ethp,no,no,,,,,repo not found or private
+node-dutils,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.11.0,196.0,active,dipankar08/dutils,yes,yes,1,1.11.0,no,yes,locked=1.11.0 < fixed=1.12.1 → still exposed
+@jonibigoud/loopback3-sdk-builder-for-angular,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,240.0,active,Jonibigoud/loopback3-sdk-builder-for-angular,no,no,,,,,repo not found or private
+webhandle-page-editor,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.9.1,16.0,active,EmergentIdeas/webhandle-page-editor,yes,yes,3,1.13.6,yes,no,locked=1.13.6 >= fixed=1.12.1 → functionally safe
+setupjs,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,33.0,active,nim579/setup.js,yes,yes,1,,,,underscore not found in lockfile
+unexpected-http,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.7.0,165.0,active,unexpectedjs/unexpected-http,yes,no,,,,,no package-lock.json at repo root
+fx-api-base,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,363.0,active,fdexfinancing/fx-api-base,no,no,,,,,repo not found or private
+dialogflow-full-nodered,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.9.1,218.0,active,ceujorge/dialogflowv2,yes,yes,1,1.11.0,no,yes,locked=1.11.0 < fixed=1.12.1 → still exposed
+demojijs,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.9.1,180.0,active,Jinzulen/DEmojiJS,yes,no,,,,,no package-lock.json at repo root
+commodore-github-bot,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,280.0,active,carterdanko/hubot-github-bot,yes,yes,1,1.10.2,no,yes,locked=1.10.2 < fixed=1.12.1 → still exposed
+atom-highlight,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,286.0,active,atom-haskell/atom-highlights,yes,no,,,,,no package-lock.json at repo root
+aws-cost-explorer,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,278.0,active,dnavarrom/aws-cost-explorer,yes,no,,,,,no package-lock.json at repo root
+twig-loader,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.9.1,263.0,active,zimmo-be/twig-loader,yes,yes,1,1.9.1,no,yes,locked=1.9.1 < fixed=1.12.1 → still exposed
+vitreum,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.7.0,199.0,active,stolksdorf/vitreum,yes,yes,1,,,,underscore not found in lockfile
+wicked-saml2-js,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.0,232.0,active,apim-haufe-io/saml2,yes,yes,2,1.13.6,yes,no,locked=1.13.6 >= fixed=1.12.1 → functionally safe
+react-native-meteor-upgraded,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,86.0,active,inProgress-team/react-native-meteor,yes,no,,,,,no package-lock.json at repo root
+handlebars-loader-neo,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.12.0,96.0,active,zebedeeLewis/handlebars-loader-neo,no,no,,,,,repo not found or private
+@bouncedinc/opentok-annotation,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,342.0,active,opentok/accelerator-annotation-js,yes,no,,,,,no package-lock.json at repo root
+anyproxy,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.7.0,322.0,active,alibaba/anyproxy,yes,no,,,,,no package-lock.json at repo root
+offshore-sql,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,>=1.8.3,127.0,active,Atlantis-Software/offshore-sql,yes,no,,,,,no package-lock.json at repo root
+node-qunit,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.11.0,236.0,active,qunitjs/node-qunit,yes,no,,,,,no package-lock.json at repo root
+node-cache,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,*,309.0,active,node-cache/node-cache,yes,yes,2,,,,underscore not found in lockfile
+trimethyl,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,1374.0,dormant,trimethyl/trimethyl,yes,yes,1,https://registry.npmjs.org/underscore/-/underscore-1.8.3.tgz,unparseable,unparseable,"locked=https://registry.npmjs.org/underscore/-/underscore-1.8.3.tgz, fixed=1.12.1, version parse failed"
+izaya,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,1240.0,dormant,mpeterdev/izaya,yes,no,,,,,no package-lock.json at repo root
+sheql,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.6.0,2326.0,dormant,tusharmath/sheql,yes,no,,,,,no package-lock.json at repo root
+abacus-authserver-stub,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,1963.0,dormant,cloudfoundry-incubator/cf-abacus,yes,no,,,,,no package-lock.json at repo root
+amd-define,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,>=1.5.0,1945.0,dormant,artemryzhov/amd-define,no,no,,,,,repo not found or private
+@jarvisaoieong/node-google-translate-free,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,1417.0,dormant,statickidz/node-google-translate-free,yes,yes,1,,,,underscore not found in lockfile
+sass-true-vendor,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,1283.0,dormant,joy-web/true,yes,no,,,,,no package-lock.json at repo root
+cmd-interface,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,*,2581.0,dormant,wyicwx/cmd-interface,yes,no,,,,,no package-lock.json at repo root
+gulp-flowcheck,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,1688.0,dormant,rwhogg/gulp-flowcheck,yes,no,,,,,no package-lock.json at repo root
+css-info,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,1929.0,dormant,jeanfredrik/css-info,yes,no,,,,,no package-lock.json at repo root
+jaguarjs-jsdoc-patched-2,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.7.0,1687.0,dormant,JamesTheGreat/jaguarjs-jsdoc,yes,no,,,,,no package-lock.json at repo root
+atom-libgit2-log-utils,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,1831.0,dormant,littlebee/atom-libgit2-log-utils,yes,no,,,,,no package-lock.json at repo root
+ipymesh-widgets,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,514.0,dormant,erdc/ipymesh,yes,yes,2,1.9.1,no,yes,locked=1.9.1 < fixed=1.12.1 → still exposed
+hubot-twitterstream,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,latest,1644.0,dormant,chamerling/hubot-twitterstream,yes,no,,,,,no package-lock.json at repo root
+pagelet4n,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.8.3,1918.0,dormant,snakekun/pagelet,yes,no,,,,,no package-lock.json at repo root
+hubot-decide,GHSA-cf4h-3jhx-xvhq,underscore,1.12.1,^1.7.0,1914.0,dormant,michikono/hubot-decide,yes,no,,,,,no package-lock.json at repo root
+ummon-server,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.21.0,278.0,active,ummon-server/ummon-server,yes,no,,,,,no package-lock.json at repo root
+@radzen/angular,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.24.0,4.0,active,akorchev/radzen,yes,no,,,,,no package-lock.json at repo root
+jk-templates,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.29.1,340.0,active,mynane/jk-templates,yes,no,,,,,no package-lock.json at repo root
+mui-form-generator,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.29.1,299.0,active,brandon-irving/mui-form-generator,no,no,,,,,repo not found or private
+erm-engagement-client,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.29.1,290.0,active,hermeshotels/engagement-chat-client,no,no,,,,,repo not found or private
+ftp-srv,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.22.1,238.0,active,autovance/ftp-srv,yes,yes,2,2.29.2,yes,no,locked=2.29.2 >= fixed=2.29.2 → functionally safe
+apicrud-ui,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.29.1,49.0,active,instantlinux/apicrud-ui,yes,no,,,,,no package-lock.json at repo root
+@types/lightpick,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.22.2,270.0,active,DefinitelyTyped/DefinitelyTyped,yes,no,,,,,no package-lock.json at repo root
+emrioutils,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.24.0,37.0,active,Emrio/emrioutils,yes,yes,2,,,,moment not found in lockfile
+@twreporter/manta,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.24.0,230.0,active,twreporter/manta,no,no,,,,,repo not found or private
+@randex/material-ui-multiple-dates-picker,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.24.0,307.0,active,randex/react-multiple-datepicker,yes,yes,1,2.24.0,no,yes,locked=2.24.0 < fixed=2.29.2 → still exposed
+@choerodon/master,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.27.0,238.0,active,choerodon/choerodon-front-master,yes,yes,1,2.29.1,no,yes,locked=2.29.1 < fixed=2.29.2 → still exposed
+wp2md.js,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.22.2,1262.0,dormant,soulteary/wp2md,yes,yes,1,2.22.2,no,yes,locked=2.22.2 < fixed=2.29.2 → still exposed
+@o2xp/react-chart,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.29.1,411.0,dormant,o2xp/react-chart,yes,no,,,,,no package-lock.json at repo root
+hubot-rm-files,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.17.1,1901.0,dormant,tsmsogn/hubot-rm-files,yes,no,,,,,no package-lock.json at repo root
+cacheable-middleware,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.22.2,1338.0,dormant,steveukx/cacheable-middleware,yes,yes,1,2.22.2,no,yes,locked=2.22.2 < fixed=2.29.2 → still exposed
+@tstrv/angular-2-daterangepicker,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.17.1,1108.0,dormant,technikhil314/angular-2-daterangepicker,yes,yes,1,2.29.1,no,yes,locked=2.29.1 < fixed=2.29.2 → still exposed
+aiokit,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.24.0,909.0,dormant,DmitryDorofeev/aiokit,no,no,,,,,repo not found or private
+rwl-date-picker,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.24.0,762.0,dormant,vlio20/angular-datepicker,yes,yes,3,,,,moment not found in lockfile
+rmsjs,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.10.2,2528.0,dormant,invelo/rms,yes,no,,,,,no package-lock.json at repo root
+rethinkdb-websocket-server-test,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.22.1,1409.0,dormant,rezaurc/rethinkdb-websocket-server,yes,no,,,,,no package-lock.json at repo root
+jser-item-category-parser,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.22.0,1464.0,dormant,jser/jser-item-category-parser,yes,no,,,,,no package-lock.json at repo root
+cra-template-ant-dashboard,GHSA-8hfj-j24r-96c4,moment,2.29.2,^2.29.1,478.0,dormant,MirrorBottle/ant-dashboard,yes,no,,,,,no package-lock.json at repo root
+bugfinder-commitpath-quantifier-sonarqube,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.1,221.0,active,penguinsAreFunny/bugFinder-commitPath-quantifier-sonarqube,yes,yes,2,2.29.1,no,yes,locked=2.29.1 < fixed=2.29.4 → still exposed
+@celastrina/core,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.1,10.0,active,celastrina/core,yes,no,,,,,no package-lock.json at repo root
+orch-daterangepicker,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.1,26.0,active,GabrielCescon/orch-daterangepicker,yes,yes,1,2.29.1,no,yes,locked=2.29.1 < fixed=2.29.4 → still exposed
+build-revision,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.28.0,361.0,active,abhishekdev/build-revision,yes,yes,1,,,,moment not found in lockfile
+@lykmapipo/weather,GHSA-wc69-rhjr-hc9g,moment,2.29.4,>=2.29.1,303.0,active,lykmapipo/weather,yes,no,,,,,no package-lock.json at repo root
+@it_mike_s/node-firebirdy,GHSA-wc69-rhjr-hc9g,moment,2.29.4,~2.29.1,337.0,active,IT-MikeS/node-firebirdy,no,no,,,,,repo not found or private
+@notyetspecified/express-server-status,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.11.1,98.0,active,notyetspecified/express-server-status,yes,no,,,,,no package-lock.json at repo root
+dl-toolkits,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.1,147.0,active,mrdulin/DL-Toolkits,yes,yes,1,2.29.1,no,yes,locked=2.29.1 < fixed=2.29.4 → still exposed
+synalgic-components,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.1,121.0,active,schwiftycode/synalgic-components,no,no,,,,,repo not found or private
+expo-components,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.24.0,337.0,active,cloudhubke/expo-components,yes,no,,,,,no package-lock.json at repo root
+@alitajs/input-tag,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.1,92.0,active,alitajs/select,yes,no,,,,,no package-lock.json at repo root
+@crescendocat/log-helper,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.3,65.0,active,crescendoCat/log-helper,yes,no,,,,,no package-lock.json at repo root
+@ucipass/jpg,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.18.1,91.0,active,ucipass/ucipass-jpg,yes,yes,1,2.29.2,no,yes,locked=2.29.2 < fixed=2.29.4 → still exposed
+@dgiot/dgiot-mqtt-dashboard,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.1,39.0,active,dgiot/dgiot-mqtt-dashboard,yes,no,,,,,no package-lock.json at repo root
+fish-ui,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.18.1,40.0,active,myliang/fish-ui,yes,yes,2,2.27.0,no,yes,locked=2.27.0 < fixed=2.29.4 → still exposed
+react-booking-form,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.29.1,70.0,active,max-sym/react-booking-form,yes,no,,,,,no package-lock.json at repo root
+pwomp,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.18.1,1736.0,dormant,frxnz/pwomp,yes,yes,1,2.18.1,no,yes,locked=2.18.1 < fixed=2.29.4 → still exposed
+freetier,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.24.0,1239.0,dormant,ccwukong/freetier,no,no,,,,,repo not found or private
+maxleap-hotload-cli,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.10.6,2297.0,dormant,MaxLeap/HotLoad,yes,no,,,,,no package-lock.json at repo root
+hain-plugin-npms,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.15.1,2100.0,dormant,ingro/hain-plugin-npms,yes,no,,,,,no package-lock.json at repo root
+hexin,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.18.1,1839.0,dormant,ccau1/hexin,yes,yes,1,2.18.1,no,yes,locked=2.18.1 < fixed=2.29.4 → still exposed
+upload-to-qiniu-webpack-plugin,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.22.2,499.0,dormant,MaelWeb/upload-to-qiniu-webpack-plugin,yes,yes,1,2.22.2,no,yes,locked=2.22.2 < fixed=2.29.4 → still exposed
+ic-datepicker,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.17.1,675.0,dormant,icklechris/ic-datepicker,yes,no,,,,,no package-lock.json at repo root
+excess,GHSA-wc69-rhjr-hc9g,moment,2.29.4,>=2.0.0,2824.0,dormant,ConnectedSets/ConnectedSets,yes,yes,1,,,,moment not found in lockfile
+hubot-timezone,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.10.3,2225.0,dormant,ryandao/hubot-timezone,yes,no,,,,,no package-lock.json at repo root
+cg-runner,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.10.6,2384.0,dormant,feugy/cg-runner,yes,no,,,,,no package-lock.json at repo root
+widget-cms,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.12.0,478.0,dormant,NodeZA/widget-cms,yes,yes,1,2.21.0,no,yes,locked=2.21.0 < fixed=2.29.4 → still exposed
+goan-react,GHSA-wc69-rhjr-hc9g,moment,2.29.4,^2.11.2,2315.0,dormant,kevineaton/goan-react,yes,no,,,,,no package-lock.json at repo root
+n_shell,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,57.0,active,nfischer/n_shell,yes,yes,2,1.2.6,yes,no,locked=1.2.6 >= fixed=1.2.6 → functionally safe
+sane,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.1.1,263.0,active,amasad/sane,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.6 → still exposed
+melit-build-war,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,340.0,active,devmelit/build-war,yes,yes,2,1.2.3,no,yes,locked=1.2.3 < fixed=1.2.6 → still exposed
+@ukhomeoffice/taskflow,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,112.0,active,UKHomeOffice/taskflow,yes,yes,3,1.2.6,yes,no,locked=1.2.6 >= fixed=1.2.6 → functionally safe
+kradan,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,334.0,active,Sellsuki/kradan,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.6 → still exposed
+teleterminal,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,238.0,active,amwmedia/teleterminal,yes,yes,1,1.2.5,no,yes,locked=1.2.5 < fixed=1.2.6 → still exposed
+unified-args,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.0.0,221.0,active,unifiedjs/unified-args,yes,no,,,,,no package-lock.json at repo root
+mediaklikk-downloader,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,142.0,active,a-sync/mediaklikk-downloader,yes,yes,2,1.2.3,no,yes,locked=1.2.3 < fixed=1.2.6 → still exposed
+@lewisl9029/pulumi-native-es-modules,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,215.0,active,pulumi/pulumi,yes,no,,,,,no package-lock.json at repo root
+node-jql,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,49.0,active,kennysng/node-jql,yes,no,,,,,no package-lock.json at repo root
+platypi-cli,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,338.0,active,Platypi/platypi-cli,yes,yes,2,1.2.8,yes,no,locked=1.2.8 >= fixed=1.2.6 → functionally safe
+@tradle/qr-schema,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,70.0,active,tradle/qr-schema,yes,no,,,,,no package-lock.json at repo root
+rxjs-grpc,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,295.0,active,kondi/rxjs-grpc,yes,no,,,,,no package-lock.json at repo root
+award,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,25.0,active,XimalayaCloud/award,yes,no,,,,,no package-lock.json at repo root
+nugget,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.1.0,29.0,active,maxogden/nugget,yes,yes,1,1.2.6,yes,no,locked=1.2.6 >= fixed=1.2.6 → functionally safe
+@stdlib/stdlib,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,209.0,active,stdlib-js/stdlib,yes,no,,,,,no package-lock.json at repo root
+autocannon-reporter,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,312.0,active,thekemkid/autocannon-reporter,yes,no,,,,,no package-lock.json at repo root
+generate-vbb-graph,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,336.0,active,derhuerst/generate-vbb-graph,yes,no,,,,,no package-lock.json at repo root
+@jupyterlab/coreutils,GHSA-xvch-5gv4-984h,minimist,1.2.6,~1.2.0,4.0,active,jupyterlab/jupyterlab,yes,no,,,,,no package-lock.json at repo root
+sm.bump,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,1884.0,dormant,sourcemint/sm.bump,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.6 → still exposed
+gic,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,2277.0,dormant,bonegollira/gic,yes,no,,,,,no package-lock.json at repo root
+coinhive-firefox-offcial,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,1158.0,dormant,cazala/coin-hive,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.6 → still exposed
+files2text,GHSA-xvch-5gv4-984h,minimist,1.2.6,1,619.0,dormant,plantain-00/files2text,yes,no,,,,,no package-lock.json at repo root
+@mapbox/geojson-merge,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,861.0,dormant,mapbox/geojson-merge,yes,no,,,,,no package-lock.json at repo root
+@wesleytodd/buildjs,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,944.0,dormant,wesleytodd/buildjs,yes,no,,,,,no package-lock.json at repo root
+api-mocking-proxy,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,1749.0,dormant,colinbate/api-mocking-proxy,yes,no,,,,,no package-lock.json at repo root
+cut-release,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.1.1,2385.0,dormant,bjoerge/cut-release,yes,no,,,,,no package-lock.json at repo root
+amount-format,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,1741.0,dormant,srcagency/amount-format,yes,no,,,,,no package-lock.json at repo root
+@thetrg/editor-widget,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,1031.0,dormant,thetrg/editor-widget,no,no,,,,,repo not found or private
+wintersmith,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,1215.0,dormant,jnordberg/wintersmith,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.6 → still exposed
+@maxwellmri/serve,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,1473.0,dormant,maxwellmri/serve,no,no,,,,,repo not found or private
+docklift,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,2185.0,dormant,kt3k/docklift,yes,no,,,,,no package-lock.json at repo root
+react-native-page-creator,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.2.0,1503.0,dormant,ucev/react-native-page-creator,no,no,,,,,repo not found or private
+pc-sub,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.1.1,2304.0,dormant,jincdream/pc-sub,yes,no,,,,,no package-lock.json at repo root
+phantomhar,GHSA-xvch-5gv4-984h,minimist,1.2.6,^1.1.0,1786.0,dormant,cvan/phantomHAR,yes,no,,,,,no package-lock.json at repo root
+@nvdlug/ab-commander,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,358.0,active,nvdlug/ab-commander,no,no,,,,,repo not found or private
+@resdir/npm-link,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,221.0,active,resdir/resdir,yes,no,,,,,no package-lock.json at repo root
+tronair-cli,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,300.0,active,colradi/tronair-cli,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.3 → still exposed
+@johnls/markdown-book,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,227.0,active,jlyonsmith/markdown-book,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.3 → still exposed
+cy-react-cli,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,77.0,active,jibenziliao/cy-react-cli,yes,no,,,,,no package-lock.json at repo root
+ffrc-cli,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,183.0,active,ishiijp/ffrc-cli,yes,no,,,,,no package-lock.json at repo root
+app-framework,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,308.0,active,scriptPilot/app-framework,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.3 → still exposed
+sdgoo-tools,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,327.0,active,sdgoo/sdgoo-tools,no,no,,,,,repo not found or private
+moda-web-library,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,1.0,active,ModaOperandi/website,no,no,,,,,repo not found or private
+sabre-mythx,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,46.0,active,b-mueller/sabre,yes,no,,,,,no package-lock.json at repo root
+commandico,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.1.1,262.0,active,martinheidegger/commandico,yes,no,,,,,no package-lock.json at repo root
+xmocker-cli,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,269.0,active,wenlonghuo/fe-mock-server,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.3 → still exposed
+melit-build-war,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,16.0,active,devmelit/build-war,yes,yes,2,1.2.3,yes,no,locked=1.2.3 >= fixed=1.2.3 → functionally safe
+meshcommander,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,7.0,active,Ylianst/MeshCommander,yes,no,,,,,no package-lock.json at repo root
+vjscli,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,9.0,active,luispmoraisc/cli,no,no,,,,,repo not found or private
+@masim/github-release-notes,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,289.0,active,masim05/github-release-notes,yes,yes,1,1.2.0,no,yes,locked=1.2.0 < fixed=1.2.3 → still exposed
+antd-tools,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,260.0,active,ant-design/antd-tools,yes,no,,,,,no package-lock.json at repo root
+raydiant-scripts,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,1.0,active,mirainc/raydiant-kit,no,no,,,,,repo not found or private
+potranslator,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,36.0,active,Samurai016/PoTranslator,yes,no,,,,,no package-lock.json at repo root
+yaml-files,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,597.0,dormant,scisco/yaml-files,yes,no,,,,,no package-lock.json at repo root
+share-files,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,740.0,dormant,antoaravinth/share-files,yes,no,,,,,no package-lock.json at repo root
+ezcmd,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,1122.0,dormant,eric7578/ezcmd,yes,no,,,,,no package-lock.json at repo root
+scaffs-cli,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,1056.0,dormant,itslenny/scaffs-cli,yes,no,,,,,no package-lock.json at repo root
+zdocs,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,*,2235.0,dormant,danzimm/zdocs,yes,no,,,,,no package-lock.json at repo root
+dool-dom,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,784.0,dormant,lcc19941214/dool-dom,yes,no,,,,,no package-lock.json at repo root
+chicago-capitalize,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.1.1,1757.0,dormant,timdp/chicago-capitalize,yes,no,,,,,no package-lock.json at repo root
+detect-generator-support,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,1505.0,dormant,planeshifter/detect-generator-support,yes,no,,,,,no package-lock.json at repo root
+gitbook-start-iaas-bbdd-alex-moi,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,1216.0,dormant,ULL-ESIT-SYTW-1617/practica-localstrategy-y-base-de-datos-alex-moi,yes,no,,,,,no package-lock.json at repo root
+nakedjs,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.1.1,1761.0,dormant,voltrevo/nakedjs,yes,no,,,,,no package-lock.json at repo root
+remote-css-select-stream,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,386.0,dormant,kessler/remote-css-select-stream,yes,no,,,,,no package-lock.json at repo root
+tsfind,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.1.1,1780.0,dormant,pspeter3/tsfind,yes,no,,,,,no package-lock.json at repo root
+demo-driven,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,1108.0,dormant,unional/demo-driven,yes,no,,,,,no package-lock.json at repo root
+font-to-swift,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,1250.0,dormant,anashalb/Font-to-Swift,yes,no,,,,,no package-lock.json at repo root
+carlopress,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.1.0,1826.0,dormant,kwo/carlopress,no,no,,,,,repo not found or private
+pngo,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.1.1,1817.0,dormant,1000ch/pngo,no,no,,,,,repo not found or private
+system-dev-install,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.2.0,613.0,dormant,IvanGaravito/system-dev-install,yes,no,,,,,no package-lock.json at repo root
+dokku-toolbelt,GHSA-vh95-rmgr-6w4m,minimist,1.2.3,^1.1.3,1669.0,dormant,digitalsadhu/dokku-toolbelt,yes,no,,,,,no package-lock.json at repo root
+storybook-builder-rspack,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.7,16.0,active,storybookjs/storybook,yes,no,,,,,no package-lock.json at repo root
+@ubio/engine,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.8,183.0,active,ubio/engine,yes,yes,2,7.3.8,no,yes,locked=7.3.8 < fixed=7.5.2 → still exposed
+@microsoft/vscode-azext-azureutils,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.7,16.0,active,Microsoft/vscode-azuretools,yes,no,,,,,no package-lock.json at repo root
+@wuzzle/helpers,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.5,330.0,active,host1-tech/wuzzle,yes,no,,,,,no package-lock.json at repo root
+capacitor-set-version,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.8,196.0,active,HausennTechnologies/capacitor-set-version,yes,yes,2,7.5.4,yes,no,locked=7.5.4 >= fixed=7.5.2 → functionally safe
+lua-wasm-bindings,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.7,293.0,active,TypeScriptToLua/lua-wasm-bindings,yes,yes,2,7.7.2,yes,no,locked=7.7.2 >= fixed=7.5.2 → functionally safe
+@weichain/safe-core-sdk,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.7,163.0,active,safe-global/safe-core-sdk,yes,no,,,,,no package-lock.json at repo root
+@pvm/update,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.0,19.0,active,Tinkoff/pvm,yes,no,,,,,no package-lock.json at repo root
+@peui-cli/package,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.5.0,27.0,active,phm-front/peui-cli,yes,no,,,,,no package-lock.json at repo root
+@weichain/safe-core-sdk-utils,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.7,163.0,active,safe-global/safe-core-sdk,yes,no,,,,,no package-lock.json at repo root
+mgs-modal,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.8,188.0,active,emmegiesse/react-mgs-modal,yes,no,,,,,no package-lock.json at repo root
+react-native-embrace,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.1.3,22.0,active,embrace-io/react-native-embrace,no,no,,,,,repo not found or private
+adapt-cli,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.5,120.0,active,adaptlearning/adapt-cli,yes,yes,3,7.7.4,yes,no,locked=7.7.4 >= fixed=7.5.2 → functionally safe
+@nx-plus/vue,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.0,198.0,active,ZachJW34/nx-plus,yes,no,,,,,no package-lock.json at repo root
+strapi-connector-mongoose-modified,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.2,283.0,active,Kai-AI-Inc/strapi,yes,no,,,,,no package-lock.json at repo root
+wfe-cli,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.5,341.0,active,wfe-cli/wfe-cli,yes,no,,,,,no package-lock.json at repo root
+@ccub/cli-utils,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.5.0,31.0,active,unclepan/fe-cli,no,no,,,,,repo not found or private
+semantic-release-multi-npm,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.1.2,295.0,active,oussstn/semantic-release-multi-npm,yes,yes,2,7.3.8,no,yes,locked=7.3.8 < fixed=7.5.2 → still exposed
+@terra-money/ledger-terra-js,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.5,287.0,active,terra-money/ledger-terra-js,yes,no,,,,,no package-lock.json at repo root
+tinyimg-scripts,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.5,321.0,active,mr-kings/tinyimg-scripts,yes,yes,1,7.3.5,no,yes,locked=7.3.5 < fixed=7.5.2 → still exposed
+react-native-arun-ramya-test,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.5,451.0,dormant,1appstudio/react-native-arun-ramya-test,no,no,,,,,repo not found or private
+asciidoc-aware-link-check,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.2,1075.0,dormant,jboxman/asciidoc-aware-link-check,yes,yes,1,7.3.5,no,yes,locked=7.3.5 < fixed=7.5.2 → still exposed
+firebase-sign-in-with-ethereum,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.5,509.0,dormant,JonDotsoy/firebase-sign-in-with-ethereum,yes,yes,2,7.3.5,no,yes,locked=7.3.5 < fixed=7.5.2 → still exposed
+electron-simple-updater,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.1.1,586.0,dormant,megahertz/electron-simple-updater,yes,no,,,,,no package-lock.json at repo root
+@compendia/ipfs-commonjs,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.2,847.0,dormant,ipfs/js-ipfs,yes,no,,,,,no package-lock.json at repo root
+catalyst,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.4,646.0,dormant,friendsoftheweb/catalyst,yes,no,,,,,no package-lock.json at repo root
+create-widget-test,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.5,578.0,dormant,cjxh/create-widget-test,yes,yes,1,6.3.0,no,yes,locked=6.3.0 < fixed=7.5.2 → still exposed
+@ice/cli,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.5,448.0,dormant,ice-lab/ice-next,yes,no,,,,,no package-lock.json at repo root
+@mr-hope/vuepress-shared-utils,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.5,598.0,dormant,Mister-Hope/vuepress-theme-hope,yes,no,,,,,no package-lock.json at repo root
+create-osdoc-app,GHSA-c2qf-rxjj-qqgw,semver,7.5.2,^7.3.2,947.0,dormant,osdoc-dev/create-osdoc-app,yes,no,,,,,no package-lock.json at repo root
+@ecomplus/apps-manager,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,154.0,active,ecomplus/apps-manager,yes,yes,3,1.14.0,yes,no,locked=1.14.0 >= fixed=0.21.2 → functionally safe
+koa2-ts-cli,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,311.0,active,kezhongfa/koa2-ts-cli,yes,no,,,,,no package-lock.json at repo root
+igeno-jumbo-grid,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,293.0,active,sakib-hossain-zim/jumbo-grid,no,no,,,,,repo not found or private
+@tooltwist/loginservice-client,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,303.0,active,tooltwist/loginservice-client-nodejs,yes,no,,,,,no package-lock.json at repo root
+openweatherapi-js-sdk,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,245.0,active,bayoudhi/openweatherapi-js-sdk,yes,yes,2,0.21.0,no,yes,locked=0.21.0 < fixed=0.21.2 → still exposed
+botkit-mock,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,236.0,active,gratifychat/BotMock,yes,no,,,,,no package-lock.json at repo root
+@vmatiiv/instagram_login,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,251.0,active,vmatiiv/instagram-login,yes,no,,,,,no package-lock.json at repo root
+node-api-erpnext,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,248.0,active,quad-tree/node-api-erpnext-v12,yes,no,,,,,no package-lock.json at repo root
+moonk-file-uploader,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21,93.0,active,m00nk/js-file-uploader,yes,no,,,,,no package-lock.json at repo root
+scrutinize-client,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,213.0,active,angles-n-daemons/scrutinize,yes,no,,,,,no package-lock.json at repo root
+@hokify/axios,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,288.0,active,nuxt-community/axios-module,yes,no,,,,,no package-lock.json at repo root
+kyma-js,GHSA-cph5-m8f7-6c5x,axios,0.21.2,^0.21.0,184.0,active,kyma-project/kyma,yes,yes,3,,,,axios not found in lockfile
+homebridge-terneo-heatfloor,GHSA-cph5-m8f7-6c5x,axios,0.21.2,>=0.19.2,431.0,dormant,wiistriker/homebridge-terneo-heatfloor,yes,no,,,,,no package-lock.json at repo root
+api-portainer,GHSA-cph5-m8f7-6c5x,axios,0.21.2,>=0.18.1,696.0,dormant,openderock/api-portainer,no,no,,,,,repo not found or private
+apigee-mint,GHSA-cph5-m8f7-6c5x,axios,0.21.2,>=0.19.0,604.0,dormant,mikesson/apigee-mint-node,yes,yes,1,0.21.2,yes,no,locked=0.21.2 >= fixed=0.21.2 → functionally safe
+@aird/sdk,GHSA-cph5-m8f7-6c5x,axios,0.21.2,*,517.0,dormant,AirDwing/js-airx-sdk,yes,no,,,,,no package-lock.json at repo root
+@textpress/gulp-deploy-from-s3,GHSA-cph5-m8f7-6c5x,axios,0.21.2,*,602.0,dormant,textpress/gulp-deploy-from-s3,yes,no,,,,,no package-lock.json at repo root
+pageloader-sethlans,GHSA-cph5-m8f7-6c5x,axios,0.21.2,*,1173.0,dormant,sethlan/project-lvl3-s262,yes,yes,1,0.18.0,no,yes,locked=0.18.0 < fixed=0.21.2 → still exposed
+zabbix-client,GHSA-cph5-m8f7-6c5x,axios,0.21.2,*,735.0,dormant,aluisiora/zabbix-typescript-client,yes,no,,,,,no package-lock.json at repo root
+rap-axios-plugin,GHSA-cph5-m8f7-6c5x,axios,0.21.2,*,1540.0,dormant,tlzzu/rap-axios-plugin,yes,no,,,,,no package-lock.json at repo root
+@nitive/axios-client-mock,GHSA-cph5-m8f7-6c5x,axios,0.21.2,>=0.18.0,719.0,dormant,Nitive/axios-client-mock,yes,no,,,,,no package-lock.json at repo root
+page-loader,GHSA-cph5-m8f7-6c5x,axios,0.21.2,>=0.16.1,1595.0,dormant,amlagoda/project-lvl3-s71,no,no,,,,,repo not found or private
+rdb-page-loader,GHSA-cph5-m8f7-6c5x,axios,0.21.2,*,1585.0,dormant,ReDBrother/page-loader,yes,no,,,,,no package-lock.json at repo root
+@panhezeng/vue-axios,GHSA-cph5-m8f7-6c5x,axios,0.21.2,latest,728.0,dormant,panhezeng/vue-axios,yes,no,,,,,no package-lock.json at repo root
+node-ifunny,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,46.0,active,theabbie/ifunny,yes,yes,1,0.21.0,no,yes,locked=0.21.0 < fixed=0.21.1 → still exposed
+ecomplus-app-sdk,GHSA-4w2v-q235-vp99,axios,0.21.1,0.x,324.0,active,ecomclub/ecomplus-app-sdk,yes,yes,2,1.13.6,yes,no,locked=1.13.6 >= fixed=0.21.1 → functionally safe
+@tides/locations,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,4.0,active,gretzky/tides,no,no,,,,,repo not found or private
+celestial-bodies,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,27.0,active,hieronymous-bean/celestial-bodies,yes,yes,1,0.21.4,yes,no,locked=0.21.4 >= fixed=0.21.1 → functionally safe
+rebrandly-cleanup,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,28.0,active,JakeMaldonado/rebrandly-cleanup,yes,yes,1,0.21.0,no,yes,locked=0.21.0 < fixed=0.21.1 → still exposed
+@rescribe/cli,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,15.0,active,rescribe-dev/rescribe,yes,no,,,,,no package-lock.json at repo root
+hongguang-style,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,22.0,active,hongguang-alt/hongguang-style,yes,yes,1,0.21.0,no,yes,locked=0.21.0 < fixed=0.21.1 → still exposed
+blockchain-payments-node,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,69.0,active,JorgenVatle/blockchain-payments-node,yes,no,,,,,no package-lock.json at repo root
+esix-api,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,8.0,active,jylescoad-ward/esix-api,no,no,,,,,repo not found or private
+@daineah/gatsby-source-gravityforms,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.19.2,91.0,active,dmachio/gatsby-source-gravityforms,yes,no,,,,,no package-lock.json at repo root
+memes.com,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,33.0,active,theabbie/memes.com,yes,yes,1,0.21.0,no,yes,locked=0.21.0 < fixed=0.21.1 → still exposed
+cra-template-ant-dashboard,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,23.0,active,MirrorBottle/ant-dashboard,yes,no,,,,,no package-lock.json at repo root
+fmgpacker,GHSA-4w2v-q235-vp99,axios,0.21.1,0.x,275.0,active,Azgaar/Fantasy-Map-Generator,yes,yes,3,,,,axios not found in lockfile
+termd,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,25.0,active,dephraiim/termd,yes,yes,1,0.21.1,yes,no,locked=0.21.1 >= fixed=0.21.1 → functionally safe
+experience-engine,GHSA-4w2v-q235-vp99,axios,0.21.1,^0.21.0,60.0,active,Source-Digital/experience-engine-sdk,no,no,,,,,repo not found or private
+mapix,GHSA-4w2v-q235-vp99,axios,0.21.1,*,585.0,dormant,ikatun/mapix,yes,yes,1,0.18.0,no,yes,locked=0.18.0 < fixed=0.21.1 → still exposed
+webpack-devil,GHSA-4w2v-q235-vp99,axios,0.21.1,0,799.0,dormant,realgeoffrey/lerna-demo,no,no,,,,,repo not found or private
+@banbrick/react-utils,GHSA-4w2v-q235-vp99,axios,0.21.1,*,675.0,dormant,JiarongGu/banbrick-redux-utils,no,no,,,,,repo not found or private
+strava-live-segments,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.19.0,581.0,dormant,Ogadai/strava-live-segments,yes,yes,1,0.19.0,no,yes,locked=0.19.0 < fixed=0.21.1 → still exposed
+@neekojs/server,GHSA-4w2v-q235-vp99,axios,0.21.1,latest,380.0,dormant,neekojs/server,yes,no,,,,,no package-lock.json at repo root
+aisweb-brasil,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.19.0,576.0,dormant,jpedroh/aisweb-brasil,no,no,,,,,repo not found or private
+getslacked,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.18.1,562.0,dormant,chandu1310/getslacked,yes,no,,,,,no package-lock.json at repo root
+react-native-surveys,GHSA-4w2v-q235-vp99,axios,0.21.1,*,454.0,dormant,venits/native-forms,yes,no,,,,,no package-lock.json at repo root
+page-loader,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.16.1,1355.0,dormant,amlagoda/project-lvl3-s71,no,no,,,,,repo not found or private
+project-test-thiago,GHSA-4w2v-q235-vp99,axios,0.21.1,*,613.0,dormant,thiagoeti/project-test,no,no,,,,,repo not found or private
+@panhezeng/vue-axios,GHSA-4w2v-q235-vp99,axios,0.21.1,latest,488.0,dormant,panhezeng/vue-axios,yes,no,,,,,no package-lock.json at repo root
+ts2swagger,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.18.1,551.0,dormant,terotests/ts2swagger,yes,yes,1,0.19.0,no,yes,locked=0.19.0 < fixed=0.21.1 → still exposed
+async-page-loader,GHSA-4w2v-q235-vp99,axios,0.21.1,*,1181.0,dormant,Rende11/page-loader,yes,no,,,,,no package-lock.json at repo root
+axiom-api,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.19.0,382.0,dormant,axiom-org/axiom,yes,no,,,,,no package-lock.json at repo root
+ts-iamport,GHSA-4w2v-q235-vp99,axios,0.21.1,>=0.18.1,475.0,dormant,tak-bro/ts-iamport,yes,no,,,,,no package-lock.json at repo root
