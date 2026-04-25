@@ -19,3 +19,5 @@ data/cache/
 data/raw/
 data/processed/03d_staging.csv
 *.log
+
+Persistence of Exposure to Vulnerable Dependencies in npm_pre revision.pdf
